@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高校生の探究発表機会一覧</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1>高校生の探究発表機会一覧</h1>
+  <p>学会の高校生部門、探究活動の交流会、コンテストを分野を絞らず集めた一覧です。詳細と最新の募集要項は、各名称のリンク先（公式ページ）で確認してください。</p>
+  <p id="meta" class="meta"></p>
+</header>
+
+<section class="controls" aria-label="絞り込みと並び替え">
+  <label>キーワード
+    <input id="q" type="search" placeholder="名称・主催・開催地など">
+  </label>
+  <label>地方
+    <select id="region"><option value="">すべて</option></select>
+  </label>
+  <label>種別
+    <select id="category"><option value="">すべて</option></select>
+  </label>
+  <label>分野
+    <select id="field"><option value="">すべて</option></select>
+  </label>
+  <label>発表形態
+    <select id="format"><option value="">すべて</option></select>
+  </label>
+  <label>並び替え
+    <select id="sort">
+      <option value="event">開催日が近い順</option>
+      <option value="deadline">申込締切が近い順</option>
+      <option value="scale">規模が大きい順</option>
+      <option value="name">名称順</option>
+    </select>
+  </label>
+</section>
+
+<p id="count" class="count" role="status"></p>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">名称（公式ページ）</th>
+        <th scope="col">種別・分野</th>
+        <th scope="col">申込締切</th>
+        <th scope="col">開催日</th>
+        <th scope="col">開催地（地方）</th>
+        <th scope="col">発表形態</th>
+        <th scope="col">受賞制度</th>
+        <th scope="col">費用・規模</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+<p class="note">「未確定」は次回日程・締切が未公表、「例年」は過去実績からの目安、「未確認」は公式情報で確認できていない項目です。大きな賞があるものは太字と枠線で示しています。</p>
+<script src="assets/app.js"></script>
+</body>
+</html>

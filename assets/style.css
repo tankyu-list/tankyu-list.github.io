@@ -1,0 +1,41 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+    "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 17px; line-height: 1.7; margin: 0 auto; max-width: 1400px;
+  padding: 16px;
+}
+h1 { font-size: 1.6rem; line-height: 1.4; }
+.meta, .count, .note { font-size: 0.95rem; }
+.controls {
+  display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0;
+}
+.controls label { display: flex; flex-direction: column; font-weight: bold; font-size: 0.95rem; }
+.controls input, .controls select {
+  font: inherit; font-size: 1rem; padding: 6px 8px; min-height: 44px;
+}
+.table-wrap { overflow-x: auto; border: 1px solid currentColor; }
+table { border-collapse: collapse; width: 100%; min-width: 1080px; }
+th, td {
+  border-bottom: 1px solid; padding: 10px; text-align: left;
+  vertical-align: top;
+}
+thead th { border-bottom: 3px double; white-space: nowrap; }
+tbody tr:nth-child(even) td { background: rgba(127, 127, 127, 0.12); }
+.name { font-weight: bold; }
+.sub { font-size: 0.9rem; }
+.big-award {
+  font-weight: bold; border: 2px solid currentColor; border-radius: 4px;
+  padding: 0 6px; display: inline-block;
+}
+.badge {
+  border: 1px dashed currentColor; border-radius: 4px; padding: 0 6px;
+  font-size: 0.85rem; white-space: nowrap;
+}
+a { text-underline-offset: 3px; }
+@media (max-width: 700px) {
+  body { font-size: 16px; padding: 10px; }
+  .controls label { flex: 1 1 45%; }
+  .controls input, .controls select { width: 100%; }
+}

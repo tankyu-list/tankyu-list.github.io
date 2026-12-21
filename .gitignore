@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+reports/changes.json
+reports/changes.md
+reports/candidates.json
+reports/candidates.md
+reports/changes-issue.md
+reports/candidates-issue.md

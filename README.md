@@ -1,0 +1,143 @@
+# 高校生の探究発表機会一覧
+
+学会の高校生部門、探究活動の交流会、入会費不要で高校生も発表できる学会、
+コンテストを、分野を絞らず集めた一覧です。開催日・開催地・申込締切・
+発表形態・受賞制度・費用・規模で絞り込み・並び替えできます。
+
+このリポジトリが**正本**です。公開ページ（GitHub Pages）も、Muse の
+Space のような外部の表示先も、ここにある `data/opportunities.json` を
+読んで表示するだけです。特定のサービスに依存しないため、表示先を
+乗り換えても、リポジトリ単体で運用を継続できます。
+
+## アーキテクチャ
+
+```text
+公式サイト（各学会・主催者）
+   │  月1回、RSS/Atom または本文ハッシュで変更検知（生成AI不使用）
+   ▼
+tools/check_updates.py ──► reports/changes.md ──► GitHub Issue
+   │                                                    │
+   │                              人間 または 任意の生成AI が内容を確認
+   │                                                    ▼
+   │                                              パッチJSON
+   │                                                    │
+   ▼                                                    ▼
+state/monitor-state.json              tools/apply_patch.py（検証して適用）
+                                                        │
+                                                        ▼
+                                          data/opportunities.json（正本）
+                                                        │
+                          ┌─────────────────────────────┼──────────────────┐
+                          ▼                             ▼                  ▼
+                    GitHub Pages                 Muse Space 等      他の表示先
+                    （index.html が              （公開JSONを          （JSONを読むだけ）
+                      JSONをfetch）               読んで表示）
+```
+
+モジュールの分離:
+
+| 部品 | 役割 | 依存 |
+| --- | --- | --- |
+| `data/opportunities.json` | 正本データ | なし（素のJSON） |
+| `schema/opportunities.schema.json` | データ形式の定義 | JSON Schema |
+| `index.html` + `assets/` | 静的サイト（表・フィルター・ソート） | フレームワークなし |
+| `tools/check_updates.py` | RSS/ハッシュによる変更検知 | Python標準ライブラリのみ |
+| `tools/validate_data.py` | データ検証 | Python標準ライブラリのみ |
+| `tools/apply_patch.py` | 修正パッチの検証・適用 | Python標準ライブラリのみ |
+| `docs/ai-review.md` | 変更確認の手順と生成AI用プロンプト雛形 | 特定サービス非依存 |
+| `config/discovery-queries.json` | 新規候補を探す検索クエリ集 | なし（素のJSON） |
+| `tools/collect_candidates.py` | RSS検索による新規候補の収集 | Python標準ライブラリのみ |
+| `tools/issue_body.py` | Issue 本文を GitHub の長さ制限内に収める | Python標準ライブラリのみ |
+| `docs/discovery-ai.md` | 候補の採否判断の手順と生成AI用プロンプト雛形 | 特定サービス非依存 |
+| `.github/workflows/check-updates.yml` | 月1回の変更チェックとIssue作成 | GitHub Actions |
+| `.github/workflows/discovery.yml` | 月1回の候補収集とIssue作成 | GitHub Actions |
+
+生成AIを使う処理は「変更レポートを読んでパッチJSONを作る」部分と
+「新規候補の採否を判断して追加用JSONを作る」部分だけに分離されています。
+使わなくても人間がパッチを書けば同じ運用ができます。
+
+## セットアップ
+
+1. GitHub で公開リポジトリを作成し、この一式を push する
+2. リポジトリの Settings → Pages で、Source を「Deploy from a branch」、
+   Branch を `main` / `(root)` にして有効化する
+3. 公開URL（`https://<ユーザー名>.github.io/<リポジトリ名>/`）で表示を確認する
+4. Settings → Actions → General で、Workflow permissions を
+   「Read and write permissions」にする（state のコミットと Issue 作成に必要）
+5. 初期状態を作る: ローカルで `python3 tools/check_updates.py --init` を
+   実行して `state/monitor-state.json` をコミットする
+   （同梱済みの場合は不要。Actions の手動実行でも代替できる）
+
+以後、毎月1日朝JSTに次の2つが走ります。
+
+- 06:00 変更チェック: 既存項目の公式ページに変更、または新規の取得失敗が
+  あれば Issue が作られます。何も変わらない月は state にも差分が出ない
+  ため、コミットも Pages の再公開も起きません。同じ取得失敗（bot 遮断の
+  403 など）が続く間は、毎月 Issue は作られません
+- 06:30 新規候補収集: RSS検索で新しい発表機会の候補を探し、新規分が
+  あれば Issue が作られます
+
+月1回、2つの Issue をまとめてレビューするのが通常の運用です。
+変更の直し方は `docs/ai-review.md`、候補の採否判断は
+`docs/discovery-ai.md` を参照してください。どちらも、内容を確認して
+パッチJSONを作り、`tools/apply_patch.py` で適用して push する流れです。
+
+2026-12-19 の初回確認で自動検知できなかったのは次の5件です。
+取得できるようになれば、その回の内容を基準として記録し（「変更」とは
+報告しません）、翌月から自動的に検知対象へ入ります。
+
+- 電子情報通信学会、ジュニア農芸化学会: 403（bot 遮断とみられる）。
+  時々の手動確認に残す
+- 日本森林学会: 募集案内 PDF が監視スクリプトからは 404。
+  PDF 自体は公式サイトに存在し、ブラウザでは開けるため、
+  リンクはそのままにし、監視だけ手動確認に残す
+- 日本土壌肥料学会、日本陸水学会: J-STAGE の 503／タイムアウト。
+  一時的なものとみられ、月次チェックで自動再試行される
+
+## ローカルでの確認
+
+```sh
+python3 tools/validate_data.py        # データ検証
+python3 -m http.server 8000           # http://localhost:8000/ で表示確認
+python3 tools/check_updates.py        # 変更検知を手動実行
+python3 tools/collect_candidates.py   # 新規候補収集を手動実行
+```
+
+## 新規発表機会の発見
+
+既存項目の変更検知とは別に、新しく生まれた発表会・学会の高校生部門・
+コンテストを探す仕組みがあります。
+
+- `config/discovery-queries.json` の検索クエリ（10件）を、APIキー不要の
+  ニュースRSS（Google News / Bing News）へ投げて候補記事を集めます
+- 既存リストの名称（「日本生態学会」のような固有部分を含む）がタイトルに
+  含まれるもの、60日より古い記事、
+  既出の記事は除外され、新規分だけが Issue になります
+- 採否判断（本当に高校生が発表できるか、公式URLはどこか）は
+  `docs/discovery-ai.md` の手順で人間または任意の生成AIが行います。
+  CI内では生成AIを使いません
+
+限界: RSS検索で拾えるのはニュースやWeb記事になったものだけです。
+学会サイトに静かに募集要項が載るだけの新設部門は拾えないことがあり、
+網羅性は保証されません。候補には無関係な記事も混ざります。
+拾い漏れに気づいたら、クエリの追加を検討してください。
+
+## データについて
+
+- `eventDate` / `deadlineDate` は確定している場合のみ `YYYY-MM-DD`、
+  未公表なら `null`。表示用の `eventText` / `deadlineText` に
+  「例年」「未確認」等の根拠を書く
+- `region` は開催地から推定した地方。推定できないものは「未定」
+- `scaleRank` は規模の目安（1=小規模 〜 5=全国規模・最大級）
+- `bigAward` は文部科学大臣賞など特に大きな賞。表示では太字＋枠線で示す
+- 申込前に、必ず公式ページで最新の募集要項を確認すること
+
+## 追加要望
+
+追加してほしい学会・発表会があれば、Issue で名称と公式URLを教えて
+ください。公式情報で確認のうえ、一覧へ追加します。
+
+## ライセンス
+
+データとコードの利用条件は、リポジトリ所有者が定めるものとします。
+各項目の情報の出典は公式ページ（各行のリンク先）です。

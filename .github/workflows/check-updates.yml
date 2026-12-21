@@ -1,0 +1,82 @@
+name: 公式ページ変更チェック
+
+# 月1回、公式ページの変更を検知する。生成AIはCI内では使わない。
+# 変更があればIssueを作成し、検知状態（state）をコミットする。
+
+on:
+  schedule:
+    # 毎月1日 06:00 JST。前月末日 21:00 UTC だが cron で月末日を指定できないため
+    # 28〜31日に起動し、最初のステップで JST の日付が1日か判定して絞る。
+    - cron: "0 21 28-31 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: JSTで毎月1日か判定（手動実行は常に対象）
+        id: date
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(TZ=Asia/Tokyo date +%d)" = "01" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "JSTで1日ではないためスキップ"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.date.outputs.run == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.date.outputs.run == 'true'
+        with:
+          python-version: "3.x"
+
+      - name: データ検証
+        if: steps.date.outputs.run == 'true'
+        run: python3 tools/validate_data.py
+
+      - name: 変更検知
+        if: steps.date.outputs.run == 'true'
+        run: python3 tools/check_updates.py
+
+      - name: レポート全文を保存
+        if: steps.date.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: reports/
+          retention-days: 90
+
+      - name: 変更または新規の取得失敗があればIssueを作成
+        if: steps.date.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(python3 -c "import json; d=json.load(open('reports/changes.json')); print(len(d['changes']) + len(d.get('newErrors', [])))")
+          if [ "$count" -gt 0 ]; then
+            printf '\n---\n全文レポート: %s/%s/actions/runs/%s （Artifacts の reports）\n' \
+              "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> reports/changes-issue.md
+            gh issue create \
+              --title "公式ページ変更検知 $(TZ=Asia/Tokyo date +%F)（${count}件）" \
+              --body-file reports/changes-issue.md
+          else
+            echo "変更なし（既知の取得失敗が続いている場合も含む）"
+          fi
+
+      - name: 検知状態をコミット
+        if: steps.date.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state/monitor-state.json
+          if git diff --cached --quiet; then
+            echo "状態に差分なし"
+          else
+            git commit -m "chore: 公式ページ変更チェック $(TZ=Asia/Tokyo date +%F)"
+            git push
+          fi

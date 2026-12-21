@@ -1,0 +1,1922 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19",
+  "items": [
+    {
+      "id": "opp-001",
+      "name": "全国高校生フォーラム",
+      "organizer": "文部科学省・Aoba-BBT",
+      "category": "交流会・発表会",
+      "fields": [
+        "グローバル・英語",
+        "人文・社会"
+      ],
+      "target": "WWL・SGH・DXハイスクール（グローバル型）校の生徒",
+      "eventText": "例年12月（直近2026-12-06）",
+      "eventDate": null,
+      "place": "国立オリンピック記念青少年総合センター（東京）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "例年8月末頃（2026年分は2026-08-31、管理機関経由）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "討論"
+      ],
+      "awards": "文部科学大臣賞1校、審査委員長賞1、奨励賞6",
+      "hasAward": true,
+      "bigAward": "文部科学大臣賞",
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "95校参加（2026年）",
+      "scaleRank": 5,
+      "url": "https://www.mext.go.jp/b_menu/houdou/2020/1422292_00009.htm",
+      "note": "英語ポスター＋生徒討論。対象校限定。"
+    },
+    {
+      "id": "opp-002",
+      "name": "全国高等学校総合文化祭・自然科学部門",
+      "organizer": "全国高等学校文化連盟・開催県等",
+      "category": "交流会・発表会",
+      "fields": [
+        "生物",
+        "化学",
+        "物理",
+        "地学・天文"
+      ],
+      "target": "各県連盟経由（県ごとに口頭各分野1・ポスター1まで）",
+      "eventText": "次回2027-08-03〜05",
+      "eventDate": "2027-08-03",
+      "place": "金沢工業大学扇が丘キャンパス（石川・野々市）",
+      "region": "中部",
+      "mode": "対面",
+      "deadlineText": "詳細は2027年3月公表予定。例年4〜5月に書類・論文提出",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "審査・表彰あり（賞名未確認）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "発表生徒1人1,000円＋交通費等",
+      "isFree": false,
+      "scaleText": "全国大会（都道府県代表）",
+      "scaleRank": 5,
+      "url": "https://2027ishikawa-soubun.pref.ishikawa.lg.jp/schedule/",
+      "note": "物理・化学・生物・地学の口頭研究発表＋分野不問ポスター。"
+    },
+    {
+      "id": "opp-003",
+      "name": "SSH生徒研究発表会",
+      "organizer": "文部科学省・JST",
+      "category": "交流会・発表会",
+      "fields": [
+        "全分野（理系中心）"
+      ],
+      "target": "SSH指定校・過去指定校のみ",
+      "eventText": "例年8月（直近2026-08-05〜06）",
+      "eventDate": null,
+      "place": "神戸国際展示場（直近）",
+      "region": "関西",
+      "mode": "対面",
+      "deadlineText": "学校経由（時期未確認）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "口頭・スライド"
+      ],
+      "awards": "文部科学大臣表彰1、JST理事長賞1、審査委員長賞2、奨励賞8、ポスター発表賞12、生徒投票賞12",
+      "hasAward": true,
+      "bigAward": "文部科学大臣表彰",
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "ポスター239校、代表12校が全体口頭発表",
+      "scaleRank": 5,
+      "url": "https://www.jst.go.jp/cpse/ssh/ssf/event_overview.html",
+      "note": "SSH指定校限定。"
+    },
+    {
+      "id": "opp-004",
+      "name": "サイエンスキャッスル Japan／World",
+      "organizer": "リバネス（Worldは東京科学大学と共催）",
+      "category": "交流会・発表会",
+      "fields": [
+        "全分野（理系中心）"
+      ],
+      "target": "中高生",
+      "eventText": "例年 Japan 6月／World 12月（World直近2026-12-12〜13）",
+      "eventDate": null,
+      "place": "World: 東京科学大学大岡山（直近）",
+      "region": "中国",
+      "mode": "対面",
+      "deadlineText": "例年 口頭8月末・ポスター9月末（World2026実績）",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "言語別グランプリ等の賞あり",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "2025年Worldは発表・聴講無料（次回要確認）",
+      "isFree": true,
+      "scaleText": "World2026 口頭24・ポスター94、11か国・地域",
+      "scaleRank": 4,
+      "url": "https://castle.lne.st/featured/50877/",
+      "note": "海外校も参加する国際色のある発表会。"
+    },
+    {
+      "id": "opp-005",
+      "name": "つくばScience Edge",
+      "organizer": "実行委員会（茨城県科学技術振興財団ほか）",
+      "category": "交流会・発表会",
+      "fields": [
+        "全分野（理系中心）"
+      ],
+      "target": "中高生（海外校含む）",
+      "eventText": "例年3月（直近2026-03-27〜28）",
+      "eventDate": null,
+      "place": "つくば国際会議場",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "口頭・スライド"
+      ],
+      "awards": "口頭発表に文部科学大臣賞ほか",
+      "hasAward": true,
+      "bigAward": "文部科学大臣賞",
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "103校・477チーム・延べ2,496人（2026年）",
+      "scaleRank": 4,
+      "url": "https://www.jtbbwt.com/files/user/ScienceEdge/files/report/repo2026_sokuhou_jpn.pdf",
+      "note": "ワークショップも併催。"
+    },
+    {
+      "id": "opp-006",
+      "name": "高校生国際シンポジウム",
+      "organizer": "Glocal Academy",
+      "category": "交流会・発表会",
+      "fields": [
+        "全分野",
+        "人文・社会",
+        "グローバル・英語"
+      ],
+      "target": "高校生、個人・チーム、日英可",
+      "eventText": "次回2027-02-16〜17",
+      "eventDate": "2027-02-16",
+      "place": "宝山ホール（鹿児島）ほか",
+      "region": "九州",
+      "mode": "対面",
+      "deadlineText": "2027-01-08（研究概要提出）",
+      "deadlineDate": "2027-01-08",
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "グランプリに文部科学大臣賞、分野賞あり",
+      "hasAward": true,
+      "bigAward": "文部科学大臣賞",
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "前回参加69校程度（二次情報）",
+      "scaleRank": 4,
+      "url": "https://www.glocal-academy.or.jp/symposium?categoryId=0c8430a3-79eb-4ad7-9a8a-38d940e075b8&appDefId=14c92d28-031e-7910-c9a8-a670011e062d",
+      "note": "人文社会〜自然科学・数学・ビジネスまで幅広い。スライド12分＋質疑7分。"
+    },
+    {
+      "id": "opp-007",
+      "name": "日本生態学会 高校生ポスター発表",
+      "organizer": "日本生態学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "高校生",
+      "eventText": "例年3月（直近2026-03-11〜15 京都）",
+      "eventDate": null,
+      "place": "大会会場（直近: 京都大学・国立京都国際会館）",
+      "region": "関西",
+      "mode": "対面＋オンライン",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "審査員特別賞等",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "未確認",
+      "scaleRank": 3,
+      "url": "https://kokusai-h.oiu.ed.jp/news/voyage/archives/929",
+      "note": "次回大会の日程は公式未確認（二次情報では2027年3月・富山）。"
+    },
+    {
+      "id": "opp-008",
+      "name": "日本動物学会 高校生ポスター",
+      "organizer": "日本動物学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "高校生",
+      "eventText": "全国大会は例年9月頃＋支部会が各地で開催",
+      "eventDate": null,
+      "place": "全国大会・各支部（関東・東北・中部・近畿等）",
+      "region": "各地",
+      "mode": "対面",
+      "deadlineText": "支部ごとに開催1〜2か月前が目安",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "口頭・スライド"
+      ],
+      "awards": "高校生ポスター賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "支部は無料・会員要件免除の例が多い",
+      "isFree": true,
+      "scaleText": "支部ごとに開催",
+      "scaleRank": 3,
+      "url": "https://www.zoology.or.jp/english/archives/news/news-7191",
+      "note": "支部会は近場で参加しやすい。中部支部は遠方者の遠隔口頭も可。"
+    },
+    {
+      "id": "opp-009",
+      "name": "日本植物学会 高校生研究ポスター発表",
+      "organizer": "日本植物学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "高校生",
+      "eventText": "例年9月（直近2026年9月・野田）",
+      "eventDate": null,
+      "place": "大会会場（直近: 千葉・野田）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "高校生ポスター賞・優秀賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "未確認",
+      "scaleRank": 3,
+      "url": "https://bsj.or.jp/jpn/others/2026keikaku.pdf",
+      "note": ""
+    },
+    {
+      "id": "opp-010",
+      "name": "日本植物生理学会 高校生生物研究発表会",
+      "organizer": "日本植物生理学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "高校生（1校最大3件・先着、指導教員経由）",
+      "eventText": "例年3月（2025年は金沢大学）",
+      "eventDate": null,
+      "place": "大会会場",
+      "region": "未定",
+      "mode": "対面",
+      "deadlineText": "例年 登録11〜12月・要旨1月（二次情報）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "最優秀賞2・優秀賞4等（2025年実績）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "例年50〜70件",
+      "scaleRank": 3,
+      "url": "https://jspp.org/annualmeeting/65/sanka.php",
+      "note": "次回日程は公式未確認。"
+    },
+    {
+      "id": "opp-011",
+      "name": "分子生物学会・生化学会合同大会（BMB）高校生研究発表",
+      "organizer": "日本分子生物学会・日本生化学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物",
+        "化学"
+      ],
+      "target": "高校生",
+      "eventText": "例年12月（直近2026-12-01〜04、高校生発表は最終日午後）",
+      "eventDate": null,
+      "place": "パシフィコ横浜（直近）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "未確認（一般演題に非会員区分あり）",
+      "isFree": null,
+      "scaleText": "前回口頭24件、ポスター50〜74件（資料により不一致）",
+      "scaleRank": 4,
+      "url": "https://www.jbsoc.or.jp/seika/wp-content/uploads/2026/06/BMB2026-2026-06-15.pdf",
+      "note": "国内最大級の生命科学系大会内での発表。"
+    },
+    {
+      "id": "opp-012",
+      "name": "日本化学会関東支部 化学クラブ研究発表会",
+      "organizer": "日本化学会関東支部",
+      "category": "学会・高校生部門",
+      "fields": [
+        "化学"
+      ],
+      "target": "中高・高専の化学／科学部（関東支部県内）",
+      "eventText": "例年3月（直近2026-03-26）",
+      "eventDate": null,
+      "place": "東京都立大学南大沢（直近）",
+      "region": "関西",
+      "mode": "対面",
+      "deadlineText": "例年 発表申込1月上旬・要旨2月上旬",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "未確認",
+      "scaleRank": 2,
+      "url": "https://kanto.csj.jp/wp-content/uploads/2025/11/2026_kagakuclub_youkou.pdf",
+      "note": "春季年会の一般発表は個人会員必須。高校生向けはこの発表会が受け皿。対象は東京・神奈川・千葉・埼玉・茨城・栃木・群馬・新潟・山梨。"
+    },
+    {
+      "id": "opp-013",
+      "name": "日本物理学会 Jr.セッション",
+      "organizer": "日本物理学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "物理"
+      ],
+      "target": "高校生・高専3年まで（中学生も可）",
+      "eventText": "例年3月（直近2026-03-14）",
+      "eventDate": null,
+      "place": "オンライン（Zoom）",
+      "region": "オンライン",
+      "mode": "オンライン",
+      "deadlineText": "例年10月末〜12月中旬（2026年分は2025-12-11締切）",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "レポート審査"
+      ],
+      "awards": "最優秀賞1・優秀賞8・審査委員特別賞3・奨励賞17",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "無料",
+      "isFree": true,
+      "scaleText": "応募114件・口頭89件（2026年）",
+      "scaleRank": 3,
+      "url": "https://pdf.gakkai-web.net/butsuri-jrsession/data/2026/22youkou.pdf",
+      "note": "レポート審査を経て口頭スライド10分＋質疑5分。"
+    },
+    {
+      "id": "opp-014",
+      "name": "電子情報通信学会 ジュニア＆学生ポスターセッション",
+      "organizer": "電子情報通信学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "情報・数学",
+        "物理"
+      ],
+      "target": "小学生〜修士（高校生明記、途中経過も可）",
+      "eventText": "例年3月・総合大会内（直近2026-03-11〜12）",
+      "eventDate": null,
+      "place": "九州産業大学（直近）",
+      "region": "九州",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "優秀賞・特別賞・奨励賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "298件（2026年）",
+      "scaleRank": 3,
+      "url": "https://pub.confit.atlas.jp/ja/event/general2026/session/2Main-Hall01-60",
+      "note": "途中経過の発表も可。"
+    },
+    {
+      "id": "opp-015",
+      "name": "日本地球惑星科学連合（JpGU）高校生ポスター発表",
+      "organizer": "日本地球惑星科学連合",
+      "category": "学会・高校生部門",
+      "fields": [
+        "地学・天文"
+      ],
+      "target": "高校生（英語のInternational Poster Sessionは中高生）",
+      "eventText": "例年5月（直近2026年5月）",
+      "eventDate": null,
+      "place": "幕張メッセ",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "例年3月受付開始・5月上旬頃締切",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "国内最大級の地球惑星科学大会内",
+      "scaleRank": 4,
+      "url": "https://www.jpgu.org/publications/mailnews/20260312/",
+      "note": "2027年大会にもセッション掲載あり（締切・費用は公式確認中）。"
+    },
+    {
+      "id": "opp-016",
+      "name": "日本気象学会 ジュニアセッション",
+      "organizer": "日本気象学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "気象・環境",
+        "地学・天文"
+      ],
+      "target": "高校生・高専3年まで・中学生",
+      "eventText": "例年5月・春季大会内（直近2026-05-16）",
+      "eventDate": null,
+      "place": "オンライン",
+      "region": "オンライン",
+      "mode": "オンライン",
+      "deadlineText": "例年1月〜4月中旬、先着40件",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "無料",
+      "isFree": true,
+      "scaleText": "先着40件",
+      "scaleRank": 2,
+      "url": "http://chugoku.esdcenter.jp/wp-content/uploads/sites/7/2026/03/b71d9e50ddfcfd8029ed0c1c90f2d399.pdf",
+      "note": "九州支部版もあり。"
+    },
+    {
+      "id": "opp-017",
+      "name": "日本農業気象学会 高校生ポスター研究発表",
+      "organizer": "日本農業気象学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "全分野",
+        "気象・環境"
+      ],
+      "target": "高校生（1校1テーマ、個人／3名まで）",
+      "eventText": "次回2027-03-16午後",
+      "eventDate": "2027-03-16",
+      "place": "岐阜大学柳戸キャンパス（全国大会内）",
+      "region": "中部",
+      "mode": "対面",
+      "deadlineText": "一次募集終了。二次募集は枠が残る場合のみ2027-02-01まで",
+      "deadlineDate": "2027-02-01",
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "無料（旅費支援あり・条件は要項確認）",
+      "isFree": true,
+      "scaleText": "参加校5〜10校予定",
+      "scaleRank": 2,
+      "url": "https://agrmet.jp/conferences/samj2027/",
+      "note": "科学技術全般・分野不問。学会員ポスター見学会つき。"
+    },
+    {
+      "id": "opp-018",
+      "name": "日本地理学会 高校生ポスターセッション",
+      "organizer": "日本地理学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "人文・社会",
+        "地学・天文"
+      ],
+      "target": "高校生（秋は教員申込・1校最大3件）",
+      "eventText": "年2回（春・秋）。春直近2026-03-26〜27",
+      "eventDate": null,
+      "place": "春: 法政大学市ヶ谷（直近）／秋: オンライン",
+      "region": "各地",
+      "mode": "対面＋オンライン",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "動画"
+      ],
+      "awards": "会長賞（最高賞）・理事長賞等",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "春2026は116件、会長賞は全国6件",
+      "scaleRank": 3,
+      "url": "https://www.ajg.or.jp/20260301/24381/",
+      "note": "秋はPDF＋5分動画または説明文のオンライン掲示。"
+    },
+    {
+      "id": "opp-019",
+      "name": "情報処理学会 中高生情報学研究コンテスト",
+      "organizer": "情報処理学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "情報・数学"
+      ],
+      "target": "中高生、4名までのチーム（1名がジュニア会員＝無料）",
+      "eventText": "次回全国大会2027-03-06",
+      "eventDate": "2027-03-06",
+      "place": "名城大学天白キャンパス（全国大会併催）",
+      "region": "中部",
+      "mode": "対面＋オンライン",
+      "deadlineText": "2026-11-04締切済み（次回は例年11月頃）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "動画"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "無料（旅費除く）",
+      "isFree": true,
+      "scaleText": "ブロック大会（オンライン）→全国大会",
+      "scaleRank": 3,
+      "url": "https://www.ipsj.or.jp/event/89chukosei.html",
+      "note": "情報学7分野。責任ある成人の同伴必須。"
+    },
+    {
+      "id": "opp-020",
+      "name": "日本天文学会 ジュニアセッション",
+      "organizer": "日本天文学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "地学・天文",
+        "物理"
+      ],
+      "target": "中高生・高専生",
+      "eventText": "例年春季大会内（直近2026年春季）",
+      "eventDate": null,
+      "place": "大会会場",
+      "region": "未定",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "未確認",
+      "scaleRank": 2,
+      "url": "https://www.asj.or.jp/jsession/2026haru/files/jsession2026_presenation-list_260131.pdf",
+      "note": "口頭1／3／4分の短い発表形式、ポスターのみも可。"
+    },
+    {
+      "id": "opp-021",
+      "name": "ジュニア農芸化学会",
+      "organizer": "日本農芸化学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "化学",
+        "生物",
+        "気象・環境"
+      ],
+      "target": "高校生・高専3年まで（個人申込可、1校最大3件）",
+      "eventText": "例年3月（直近2026-03-12 同志社大学）",
+      "eventDate": null,
+      "place": "大会会場",
+      "region": "未定",
+      "mode": "対面",
+      "deadlineText": "例年12月上旬（二次情報）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "ポスター賞（金賞・銀賞・銅賞）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "登録無料（2026年）",
+      "isFree": true,
+      "scaleText": "128テーマ・100校超（2026年）",
+      "scaleRank": 4,
+      "url": "https://www.jsbba.or.jp/wp-content/uploads/file/event/junior/jsbba2026_junior_poster.pdf",
+      "note": "化学・生物・食品・環境・生命科学。A4要旨1枚＋A0ポスター。"
+    },
+    {
+      "id": "opp-022",
+      "name": "日本環境教育学会 高校生部門",
+      "organizer": "日本環境教育学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "気象・環境",
+        "SDGs・地域"
+      ],
+      "target": "高校生",
+      "eventText": "直近2026-09-12（2026年新設）",
+      "eventDate": null,
+      "place": "白梅学園大学（小平）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "資料間で不一致のため公式要確認",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "奨励賞系の表彰機会あり（賞名未確認）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "高校生・引率教員無料",
+      "isFree": true,
+      "scaleText": "2026年新設",
+      "scaleRank": 2,
+      "url": "https://jsoee.jp/sitemap.html",
+      "note": ""
+    },
+    {
+      "id": "opp-023",
+      "name": "日本古生物学会 高校生ポスター発表",
+      "organizer": "日本古生物学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "地学・天文",
+        "生物"
+      ],
+      "target": "高校生",
+      "eventText": "例会・年会内（直近例2025年12月・鹿児島）",
+      "eventDate": null,
+      "place": "例会会場",
+      "region": "未定",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "旧・高校生ポスター賞は2024年で終了（二次情報）",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "高校生は無料参加可（2013年から）",
+      "isFree": true,
+      "scaleText": "高校生8件／ポスター48件（直近例）",
+      "scaleRank": 1,
+      "url": "https://www.palaeo-soc-japan.jp/activity.html",
+      "note": ""
+    },
+    {
+      "id": "opp-024",
+      "name": "日本魚類学会 中高生研究発表",
+      "organizer": "日本魚類学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "中高生、個人・グループ、国籍不問",
+      "eventText": "例年秋（直近2026-10-11）",
+      "eventDate": null,
+      "place": "長浜バイオ大学（滋賀・直近）",
+      "region": "関西",
+      "mode": "対面",
+      "deadlineText": "例年7月下旬",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "中高生優秀発表賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "発表生徒・引率1名無料",
+      "isFree": true,
+      "scaleText": "未確認",
+      "scaleRank": 2,
+      "url": "https://www.fish-isj.jp/event/nenkai_sympohist/n60/hsstudent/",
+      "note": "A0ポスター、コアタイム説明。"
+    },
+    {
+      "id": "opp-025",
+      "name": "日本森林学会 高校生ポスター発表",
+      "organizer": "日本森林学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物",
+        "気象・環境"
+      ],
+      "target": "高校生（1校1〜2件、教員が手続き）",
+      "eventText": "次回2027-03-16（大会2027-03-14〜17内）",
+      "eventDate": "2027-03-16",
+      "place": "琉球大学千原キャンパス",
+      "region": "沖縄",
+      "mode": "対面",
+      "deadlineText": "申込2026-11-13済み、要旨2027-01-12、ポスター2027-02-19",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "最優秀賞等（2026年は最優秀賞2）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "生徒・教員・関係者無料（他セッション聴講可）",
+      "isFree": true,
+      "scaleText": "2026年は28校40件",
+      "scaleRank": 2,
+      "url": "https://www.forestry.jp/content/images/2026/10/%E9%AB%98%E6%A0%A1%E7%94%9F%E3%83%9D%E3%82%B9%E3%83%BF%E3%83%BC%E5%8B%9F%E9%9B%86%E6%A1%88%E5%86%85_261023.pdf",
+      "note": "A0ポスター事前提出。"
+    },
+    {
+      "id": "opp-026",
+      "name": "日本水産学会 高校生ポスター発表",
+      "organizer": "日本水産学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物",
+        "気象・環境"
+      ],
+      "target": "高校生",
+      "eventText": "春・秋の大会内（春直近2026-03-26〜29）",
+      "eventDate": null,
+      "place": "春: 東京海洋大学品川／秋: 東海大学静岡（直近）",
+      "region": "各地",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "優秀賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "春2026は94件",
+      "scaleRank": 3,
+      "url": "https://www.tamagawa.jp/academy/lower_upper_d/news/detail_25825.html",
+      "note": "水産・海洋分野。"
+    },
+    {
+      "id": "opp-027",
+      "name": "日本昆虫学会 小中高生ポスター発表",
+      "organizer": "日本昆虫学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "小中高生",
+      "eventText": "例年9月・大会内（直近2026-09-13）",
+      "eventDate": null,
+      "place": "龍谷大学（直近）",
+      "region": "関西",
+      "mode": "対面",
+      "deadlineText": "例年6月頃",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "参加賞・優秀賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "引率含め無料（2025年）",
+      "isFree": true,
+      "scaleText": "未確認",
+      "scaleRank": 2,
+      "url": "https://entsoc.jp/meeting/2025/",
+      "note": "昆虫・節足動物。A0ポスター、コアタイム。"
+    },
+    {
+      "id": "opp-028",
+      "name": "日本金属学会 高校生ポスター発表",
+      "organizer": "日本金属学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "全分野",
+        "化学",
+        "物理"
+      ],
+      "target": "高校生・高専3年まで（テーマ自由）",
+      "eventText": "春・秋年2回（直近2026-09-23 秋田大学）",
+      "eventDate": null,
+      "place": "大会会場（対面のみ）",
+      "region": "未定",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "金属学会長賞・最優秀ポスター賞・優秀ポスター賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "発表者・共同研究者・指導教員等は参加費免除（ユース会員付与）",
+      "isFree": true,
+      "scaleText": "2026年春: 会長賞1・最優秀2・優秀26",
+      "scaleRank": 3,
+      "url": "https://pub-files.atlas.jp/public/jimm2026spring/pdf/HSP15th_Jushosya_ja_20260323112835894.pdf",
+      "note": "材料に限らず探究・技術全般のテーマ可。"
+    },
+    {
+      "id": "opp-029",
+      "name": "日本鉱物科学会 中高生ポスター発表セッション",
+      "organizer": "日本鉱物科学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "地学・天文",
+        "化学"
+      ],
+      "target": "中高生",
+      "eventText": "直近2026-09-26（2026年新設）",
+      "eventDate": null,
+      "place": "東京大学本郷（直近）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "優秀発表表彰あり（賞名未確認）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "無料",
+      "isFree": true,
+      "scaleText": "2026年新設",
+      "scaleRank": 1,
+      "url": "https://jams-mineral.jp/wpsystem/wp-content/uploads/2026/09/adc7ba734359f0b90a43b0d05ee900ba.pdf",
+      "note": "鉱物・結晶・地質。同学会誌に高校生向け投稿欄も整備中。"
+    },
+    {
+      "id": "opp-030",
+      "name": "日本土壌肥料学会 高校生による研究発表会",
+      "organizer": "日本土壌肥料学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物",
+        "化学",
+        "気象・環境"
+      ],
+      "target": "高校生（入会不要）",
+      "eventText": "例年9月（2025年は新潟大学＋オンライン）",
+      "eventDate": null,
+      "place": "大会会場＋オンライン",
+      "region": "各地",
+      "mode": "対面＋オンライン",
+      "deadlineText": "例年 発表申込5月上旬・要旨5月末（二次情報）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "最優秀ポスター賞・優秀ポスター賞（対面／オンライン別）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "入会不要（参加費は未確認）",
+      "isFree": null,
+      "scaleText": "2025年 対面9校16課題、オンライン7校13課題",
+      "scaleRank": 2,
+      "url": "https://www.jstage.jst.go.jp/article/dojo/97/3/97_970310/_pdf/-char/en",
+      "note": "土壌・肥料・植物栄養・食料・環境。Slackでのオンライン発表併用。"
+    },
+    {
+      "id": "opp-031",
+      "name": "日本学生科学賞",
+      "organizer": "読売新聞社",
+      "category": "コンテスト",
+      "fields": [
+        "生物",
+        "化学",
+        "物理",
+        "地学・天文",
+        "情報・数学"
+      ],
+      "target": "中高生・高専／定時制3年まで、個人・共同",
+      "eventText": "例年秋〜12月（都道府県審査→中央審査→表彰式）",
+      "eventDate": null,
+      "place": "各都道府県→中央審査（東京）",
+      "region": "全国",
+      "mode": "書類・審査＋対面",
+      "deadlineText": "分野・都道府県により異なる（例年8月末〜10月）",
+      "deadlineDate": null,
+      "formats": [
+        "レポート審査",
+        "口頭・スライド"
+      ],
+      "awards": "内閣総理大臣賞、文部科学大臣賞、環境大臣賞、読売新聞社賞、入選1〜3等、学校賞等",
+      "hasAward": true,
+      "bigAward": "内閣総理大臣賞・文部科学大臣賞",
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "第69回応募約75,000件。高校生上位者はISEF候補",
+      "scaleRank": 5,
+      "url": "https://event.yomiuri.co.jp/jssa/how",
+      "note": "国内最大級の科学研究コンテスト。"
+    },
+    {
+      "id": "opp-032",
+      "name": "高校生・高専生科学技術チャレンジ（JSEC）",
+      "organizer": "朝日新聞社・テレビ朝日",
+      "category": "コンテスト",
+      "fields": [
+        "全分野（理系中心）",
+        "情報・数学"
+      ],
+      "target": "高校生・高専生（1〜3名部門／4〜20名部門）",
+      "eventText": "例年12月に最終審査・表彰（2026年分は2026-12-12〜13）",
+      "eventDate": null,
+      "place": "東京（会場は公式未確認）",
+      "region": "関東",
+      "mode": "書類・審査＋対面",
+      "deadlineText": "例年8月下旬〜9月下旬（要旨＋研究レポート）",
+      "deadlineDate": null,
+      "formats": [
+        "レポート審査",
+        "ポスター",
+        "口頭・スライド"
+      ],
+      "awards": "未確認（公式抽出未了）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "科学技術・数学21分野",
+      "scaleRank": 5,
+      "url": "https://manabu.asahi.com/jsec/subscription/index.html",
+      "note": "書類審査→予備／一次審査→最終ポスター・プレゼン審査。"
+    },
+    {
+      "id": "opp-033",
+      "name": "全国高校生マイプロジェクトアワード",
+      "organizer": "実行委員会／認定NPO法人カタリバ",
+      "category": "コンテスト",
+      "fields": [
+        "全分野",
+        "SDGs・地域",
+        "人文・社会"
+      ],
+      "target": "高校生・同等年齢（代表者応募）",
+      "eventText": "地域Summit 12〜1月→全国Summit 3月（2026年度は2027-03-19〜21）",
+      "eventDate": "2027-03-19",
+      "place": "昭和女子大学（全国Summit・二次情報）／Advancedはオンライン",
+      "region": "各地",
+      "mode": "対面＋オンライン",
+      "deadlineText": "2026年度分は2026-12-04締切済み（例年10月中旬〜12月上旬）",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "動画",
+        "レポート審査"
+      ],
+      "awards": "文部科学大臣賞が最高賞（前回実績）",
+      "hasAward": true,
+      "bigAward": "文部科学大臣賞",
+      "fee": "無料（二次情報）",
+      "isFree": true,
+      "scaleText": "前回約3,463プロジェクト・9,441名、全国48プロジェクト",
+      "scaleRank": 5,
+      "url": "https://myprojects.jp/award/",
+      "note": "探究全般・地域課題。国内最大級の探究発表の場。"
+    },
+    {
+      "id": "opp-034",
+      "name": "中高生探究コンテスト",
+      "organizer": "CURIO SCHOOL",
+      "category": "コンテスト",
+      "fields": [
+        "全分野"
+      ],
+      "target": "中高生（10名まで、最終発表者4名まで）",
+      "eventText": "決勝2027-03-13",
+      "eventDate": "2027-03-13",
+      "place": "神奈川大学みなとみらいキャンパス",
+      "region": "関東",
+      "mode": "書類・審査＋対面",
+      "deadlineText": "2027-01-19 23:59",
+      "deadlineDate": "2027-01-19",
+      "formats": [
+        "レポート審査",
+        "動画",
+        "口頭・スライド"
+      ],
+      "awards": "グランプリ・準グランプリ・協賛賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "2026年応募6,122件・11,912名、決勝12組",
+      "scaleRank": 4,
+      "url": "https://tankyucontest.jp/",
+      "note": "「好き部門」「困りごと部門」、中高別部門。PDF提出→動画→対面発表。"
+    },
+    {
+      "id": "opp-035",
+      "name": "高校化学グランドコンテスト",
+      "organizer": "芝浦工業大学",
+      "category": "コンテスト",
+      "fields": [
+        "化学"
+      ],
+      "target": "高校生・高専3年まで",
+      "eventText": "例年10月（直近2026-10-24〜25）",
+      "eventDate": null,
+      "place": "芝浦工業大学豊洲キャンパス",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "例年7月〜8月下旬（応募・研究要旨）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "口頭・スライド"
+      ],
+      "awards": "1位文部科学大臣賞、2位化学未来賞、3位化学技術賞ほか",
+      "hasAward": true,
+      "bigAward": "文部科学大臣賞",
+      "fee": "遠方者旅費支援あり（参加費未確認）",
+      "isFree": null,
+      "scaleText": "74校120チーム328名＋海外4チーム（2026年）",
+      "scaleRank": 4,
+      "url": "https://www.shibaura-it.ac.jp/gracon/2026/index.html",
+      "note": "ポスター＋上位10チーム口頭発表。"
+    },
+    {
+      "id": "opp-036",
+      "name": "全国ユース環境活動発表大会",
+      "organizer": "実行委員会（環境省・環境再生保全機構・国連大学IAS）",
+      "category": "コンテスト",
+      "fields": [
+        "気象・環境",
+        "SDGs・地域"
+      ],
+      "target": "高校・高専・中等教育学校のグループ",
+      "eventText": "地方大会11〜12月→全国大会2027-01-30〜31",
+      "eventDate": "2027-01-30",
+      "place": "国連大学ウ・タント国際会議場（東京）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "2026年度分は2026-10-27締切済み",
+      "deadlineDate": null,
+      "formats": [
+        "レポート審査",
+        "口頭・スライド"
+      ],
+      "awards": "環境大臣賞、環境再生保全機構理事長賞、国連大学IAS所長賞等",
+      "hasAward": true,
+      "bigAward": "環境大臣賞",
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "全国8地域の地方大会",
+      "scaleRank": 4,
+      "url": "https://www.erca.go.jp/jfge/youth/youth2026/pdf/annai.pdf",
+      "note": "環境・SDGs活動の発表大会。"
+    },
+    {
+      "id": "opp-037",
+      "name": "SDGs探究AWARDS 2026",
+      "organizer": "未来教育推進機構UMEDAI",
+      "category": "コンテスト",
+      "fields": [
+        "SDGs・地域",
+        "全分野"
+      ],
+      "target": "中学生〜大学生・社会人、個人・グループ",
+      "eventText": "結果発表2027年2月下旬、表彰式2027-03-13",
+      "eventDate": "2027-03-13",
+      "place": "オンライン（表彰式）",
+      "region": "オンライン",
+      "mode": "書類・審査＋オンライン",
+      "deadlineText": "2027-02-01",
+      "deadlineDate": "2027-02-01",
+      "formats": [
+        "ポスター",
+        "動画",
+        "レポート審査"
+      ],
+      "awards": "最優秀賞・部門優秀賞（詳細未確認）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "第8回、累計応募約9,700件",
+      "scaleRank": 3,
+      "url": "https://sdgs-awards.umedai.jp/",
+      "note": "実践／ものづくり／研究調査／企画等の部門。作品データ提出型。"
+    },
+    {
+      "id": "opp-038",
+      "name": "SDGs QUEST みらい甲子園2026",
+      "organizer": "エリア実行委員会（未来教育）",
+      "category": "コンテスト",
+      "fields": [
+        "SDGs・地域"
+      ],
+      "target": "高校生2〜6名チーム（原則1〜2年生相当）",
+      "eventText": "全国24エリア大会（一部2027年3月）",
+      "eventDate": null,
+      "place": "全国24エリア（47都道府県）",
+      "region": "全国",
+      "mode": "対面＋オンライン",
+      "deadlineText": "2026年度分は2026-12-01または12-10締切済み（エリア別）",
+      "deadlineDate": null,
+      "formats": [
+        "レポート審査",
+        "動画"
+      ],
+      "awards": "未確認",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "全国24エリア大会",
+      "scaleRank": 3,
+      "url": "https://sdgs.ac/entryform",
+      "note": "企画書PDF6ページ→決勝5分プレゼン動画。"
+    },
+    {
+      "id": "opp-039",
+      "name": "地歴甲子園－全国高校生歴史フォーラム",
+      "organizer": "奈良大学",
+      "category": "コンテスト",
+      "fields": [
+        "人文・社会"
+      ],
+      "target": "高校生、個人・グループ（学校経由・個人応募可）",
+      "eventText": "例年11月（直近2026-11-28）",
+      "eventDate": null,
+      "place": "奈良大学",
+      "region": "関西",
+      "mode": "書類・審査＋対面",
+      "deadlineText": "例年9月上旬",
+      "deadlineDate": null,
+      "formats": [
+        "レポート審査",
+        "口頭・スライド"
+      ],
+      "awards": "優秀賞5・佳作5、学長賞・知事賞・優秀発表賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "応募98件（2026年）",
+      "scaleRank": 2,
+      "url": "https://www.nara-u.ac.jp/forum/outline/",
+      "note": "地理・歴史全般。研究レポート→優秀5作品が口頭発表。"
+    },
+    {
+      "id": "opp-040",
+      "name": "レキタン2026 全国高校生歴史探究ポスターコンクール",
+      "organizer": "東北芸術工科大学",
+      "category": "コンテスト",
+      "fields": [
+        "人文・社会"
+      ],
+      "target": "高校生（教員指導下、1〜10名、1校複数応募可）",
+      "eventText": "結果2027年3月上旬、表彰式3月中旬",
+      "eventDate": null,
+      "place": "来場不要（メール提出で完結）",
+      "region": "オンライン",
+      "mode": "書類・審査＋動画",
+      "deadlineText": "2027-02-14",
+      "deadlineDate": "2027-02-14",
+      "formats": [
+        "ポスター",
+        "動画"
+      ],
+      "awards": "最優秀賞1（5万円）・優秀賞2（2万円）等",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "未確認",
+      "scaleRank": 2,
+      "url": "https://www.tuad.ac.jp/wp/wp-content/uploads/2026/07/rekitan2026_yoko.pdf",
+      "note": "歴史遺産・地域史文化。ポスター画像＋口頭発表動画を提出。"
+    },
+    {
+      "id": "opp-041",
+      "name": "Change Maker Awards",
+      "organizer": "英語4技能・探究学習推進協会",
+      "category": "コンテスト",
+      "fields": [
+        "グローバル・英語",
+        "全分野"
+      ],
+      "target": "中1〜高3、個人／2〜4名チーム",
+      "eventText": "全国大会2027-03-21（会場未確認）",
+      "eventDate": "2027-03-21",
+      "place": "東京（前回: 東京国際交流館）",
+      "region": "関東",
+      "mode": "対面＋オンライン",
+      "deadlineText": "2026年度分は2026-12-03締切済み",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "動画"
+      ],
+      "awards": "全国参加者に国内外学習支援最大60万円（前回要項）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "地域ブロック予選→全国大会",
+      "scaleRank": 3,
+      "url": "https://esibla.or.jp/change-maker-awards/uploads/8th_CMA_overview.pdf",
+      "note": "探究を英語7分で発表。審査は英語2割・探究内容8割。"
+    },
+    {
+      "id": "opp-042",
+      "name": "Q-1 ～U-18が未来を変える★研究発表SHOW～",
+      "organizer": "朝日放送テレビ",
+      "category": "コンテスト",
+      "fields": [
+        "全分野"
+      ],
+      "target": "U-18",
+      "eventText": "例年7月決勝（2026年は2026-07-18）",
+      "eventDate": null,
+      "place": "国立オリンピック記念青少年総合センター小ホール",
+      "region": "関東",
+      "mode": "書類・審査＋対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "レポート審査",
+        "動画",
+        "口頭・スライド"
+      ],
+      "awards": "最優秀イノベーター",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "応募349チーム（2026年）",
+      "scaleRank": 3,
+      "url": "https://www.asahi.co.jp/q-1/",
+      "note": "書類・動画審査→準決勝17チーム→決勝3チーム、9分プレゼン。"
+    },
+    {
+      "id": "opp-043",
+      "name": "藤原ナチュラルヒストリー振興財団 高校生ポスター研究発表",
+      "organizer": "藤原ナチュラルヒストリー振興財団",
+      "category": "コンテスト",
+      "fields": [
+        "生物",
+        "地学・天文",
+        "気象・環境"
+      ],
+      "target": "高校生",
+      "eventText": "例年11月頃（直近2026-11-08）",
+      "eventDate": null,
+      "place": "慶應義塾大学日吉キャンパス（直近）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "最優秀賞等（副賞に顕微鏡の例）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "募集20件程度",
+      "scaleRank": 1,
+      "url": "https://fujiwara-nh.or.jp/archives/poster/",
+      "note": "自然史分野。"
+    },
+    {
+      "id": "opp-044",
+      "name": "日本生物教育学会 中高生ポスター発表",
+      "organizer": "日本生物教育学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "中高生（中等教育学校在学者を含む）",
+      "eventText": "次回2027-01-09〜10（第111回全国大会）",
+      "eventDate": "2027-01-09",
+      "place": "中村学園大学（福岡）",
+      "region": "九州",
+      "mode": "対面",
+      "deadlineText": "未確認（例年10〜12月頃）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "最優秀賞1・優秀賞3・奨励賞4（2026年第110回実績）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "参加無料（第108回実績、次回は未確認）",
+      "isFree": null,
+      "scaleText": "中高生発表64件（2026年第110回）",
+      "scaleRank": 3,
+      "url": "https://sbsej.jp/event2/index_2.html",
+      "note": "生物全般・生物が関係する自然環境が対象。文献調査のみの発表は不可、各校2発表以内という要項の例あり。第111回の中高生ポスター募集要項は公式未確認。"
+    },
+    {
+      "id": "opp-045",
+      "name": "日本地質学会 ジュニアセッション",
+      "organizer": "日本地質学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "地学・天文"
+      ],
+      "target": "小・中・高校生",
+      "eventText": "次回2027-09-05〜07（第134年学術大会、ジュニアセッション実施日は未確認）",
+      "eventDate": null,
+      "place": "つくば国際会議場（茨城）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "未確認（2025年大会は7月25日締切）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "優秀賞1・奨励賞4（2025年実績）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "参加者・引率者とも無料（2025年実績、次回は未確認）",
+      "isFree": null,
+      "scaleText": "19グループ（2026年金沢大会）",
+      "scaleRank": 2,
+      "url": "http://geosociety.jp/uploads/fckeditor/NEWS_BN/2025-05.pdf",
+      "note": "地学クラブや授業の研究を募集。2027年のジュニアセッション募集要項は公式未確認。"
+    },
+    {
+      "id": "opp-046",
+      "name": "日本霊長類学会 中学・高校生発表",
+      "organizer": "日本霊長類学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "中高生",
+      "eventText": "次回2027-07-09〜11（第43回大会、中高生発表の実施日は未確認）",
+      "eventDate": null,
+      "place": "大阪大学豊中キャンパス・中之島センター（大阪）",
+      "region": "関西",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "最優秀発表賞・優秀発表賞・大会長研究奨励賞（2026年実績）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "中高生発表者は参加費無料（2026年実績、次回は未確認）",
+      "isFree": null,
+      "scaleText": "6件（2026年）",
+      "scaleRank": 1,
+      "url": "https://www.primate-society.com/education/highschool.html",
+      "note": "年次大会に合わせた中高生発表が学会の事業として位置付けられている。"
+    },
+    {
+      "id": "opp-047",
+      "name": "日本土壌動物学会 高校生ポスター発表",
+      "organizer": "日本土壌動物学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "高校生",
+      "eventText": "例年5月頃（直近2026-05-30〜31、次回未確認）",
+      "eventDate": null,
+      "place": "大会会場（直近: 大東文化大学）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "未確認",
+      "scaleRank": 1,
+      "url": "https://sites.google.com/view/jssz47/",
+      "note": "条件付き。会場に余裕がある場合に非会員の高校生のポスター発表・聴講を認める形で、会員優先・人数制限の可能性あり。"
+    },
+    {
+      "id": "opp-048",
+      "name": "日本陸水学会 小中高生ポスター発表",
+      "organizer": "日本陸水学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物",
+        "気象・環境",
+        "地学・天文"
+      ],
+      "target": "小中高生",
+      "eventText": "次回2027年東海地域開催予定（日程・会場未確認）",
+      "eventDate": null,
+      "place": "東海地域（詳細未確認）",
+      "region": "中部",
+      "mode": "対面",
+      "deadlineText": "未確認（2025年大会は7月25日締切）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "優秀賞等のポスター賞あり",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "未確認",
+      "scaleRank": 1,
+      "url": "https://www.jstage.jst.go.jp/article/rikusui/87/1/87_81/_article/-char/ja",
+      "note": "湖沼・河川など陸水環境の研究。2018年から継続実施。"
+    },
+    {
+      "id": "opp-049",
+      "name": "日本再生医療学会 中高生のためのセッション",
+      "organizer": "日本再生医療学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "中学生・高校生",
+      "eventText": "次回2027-03-18〜19（第26回総会内）",
+      "eventDate": "2027-03-18",
+      "place": "国立京都国際会館（京都）",
+      "region": "関西",
+      "mode": "対面",
+      "deadlineText": "2026-11-06締切済み（作文は2026-12-07）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "口頭・スライド"
+      ],
+      "awards": "各コース表彰（金賞・銀賞・銅賞等、2026年実績）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "参加費無料",
+      "isFree": true,
+      "scaleText": "アドバンスト募集6チーム",
+      "scaleRank": 1,
+      "url": "https://www.congre.co.jp/jsrm2027/session/",
+      "note": "ポスターのベーシック、課題型プレゼンのアドバンスト、作文の3コース。担当教員の許可が必要。"
+    },
+    {
+      "id": "opp-050",
+      "name": "日本進化学会 みんなのジュニア進化学",
+      "organizer": "日本進化学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "高校生（小・中等学校在籍者は事前相談）",
+      "eventText": "例年8月（直近2026-08-21、次回未確認）",
+      "eventDate": null,
+      "place": "大会会場（直近: 名古屋大学東山キャンパス）",
+      "region": "中部",
+      "mode": "対面",
+      "deadlineText": "例年7月末頃",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "全発表に賞状、特に優秀なものに最優秀賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "参加無料（発表者全員＋引率1名は大会参加費免除）",
+      "isFree": true,
+      "scaleText": "未確認",
+      "scaleRank": 2,
+      "url": "https://sesj2026.agr.nagoya-u.ac.jp/highschool-poster.html",
+      "note": "進化だけでなく生態系・化石など生物多様性に関わる広い内容を歓迎。"
+    },
+    {
+      "id": "opp-051",
+      "name": "日本菌学会 中高生ポスター発表",
+      "organizer": "日本菌学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "中学生・高校生・高専生（入会不要）",
+      "eventText": "例年5月（直近2026-05-16〜17、次回未確認）",
+      "eventDate": null,
+      "place": "大会会場（直近: 筑波大学）",
+      "region": "関東",
+      "mode": "対面",
+      "deadlineText": "例年3月末頃",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "口頭・スライド"
+      ],
+      "awards": "優秀賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "参加無料（発表者全員＋引率者は大会参加費免除）",
+      "isFree": true,
+      "scaleText": "未確認",
+      "scaleRank": 1,
+      "url": "https://sites.google.com/view/msj70thcongress/%E5%8F%82%E5%8A%A0%E7%99%BB%E9%8C%B2-registration/%E4%B8%AD%E9%AB%98%E7%94%9F%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E7%99%BA%E8%A1%A8",
+      "note": "ポスター＋3〜5分のフラッシュトーク。"
+    },
+    {
+      "id": "opp-052",
+      "name": "日本微生物生態学会 高校生ポスター発表",
+      "organizer": "日本微生物生態学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物",
+        "気象・環境"
+      ],
+      "target": "高校生",
+      "eventText": "例年9月頃（直近2026-09-28、次回未確認）",
+      "eventDate": null,
+      "place": "大会会場（直近: 高知）",
+      "region": "四国",
+      "mode": "対面",
+      "deadlineText": "例年7月下旬頃",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "参加無料（高校生・引率教員、2026年実績）",
+      "isFree": true,
+      "scaleText": "未確認",
+      "scaleRank": 1,
+      "url": "https://2026.jsme-conference.net/",
+      "note": ""
+    },
+    {
+      "id": "opp-053",
+      "name": "日本草地学会 高校生研究発表",
+      "organizer": "日本草地学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "高校生（個人・グループ）",
+      "eventText": "次回2027-03-26（長野大会内）",
+      "eventDate": "2027-03-26",
+      "place": "信州大学長野（教育）キャンパス",
+      "region": "中部",
+      "mode": "対面",
+      "deadlineText": "2027-01-18 17:00（申込・要旨）",
+      "deadlineDate": "2027-01-18",
+      "formats": [
+        "口頭・スライド"
+      ],
+      "awards": "高校生優秀発表賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "参加無料（発表者全員＋引率教員等）",
+      "isFree": true,
+      "scaleText": "高校生発表2件（2026年実績）",
+      "scaleRank": 1,
+      "url": "https://grasslandscience.jpn.org/taikai/%E9%AB%98%E6%A0%A1%E7%94%9F%E7%99%BA%E8%A1%A8%E7%94%B3%E8%BE%BC%E3%81%BF/",
+      "note": "草地・牧草・畜産分野。申込は教員・保護者等の責任者が行う。"
+    },
+    {
+      "id": "opp-054",
+      "name": "日本細菌学会 中・高校生研究発表セッション",
+      "organizer": "日本細菌学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "中学生・高校生",
+      "eventText": "例年3月・総会内（直近2026-03-22、次回セッション実施は未確認）",
+      "eventDate": null,
+      "place": "総会会場（直近: 広島国際会議場）",
+      "region": "中国",
+      "mode": "対面",
+      "deadlineText": "未確認",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "未確認",
+      "scaleRank": 1,
+      "url": "https://jsbac.org/pdf/250731.pdf",
+      "note": "学会企画として継続実施。第100回総会（2027年）での実施・募集要項は公式未確認。"
+    },
+    {
+      "id": "opp-055",
+      "name": "日本鳥学会 高校生および小・中学生ポスター発表",
+      "organizer": "日本鳥学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物"
+      ],
+      "target": "高校生および小・中学生（会員資格不要）",
+      "eventText": "例年秋（直近2026-10-31〜11-01、次回未確認）",
+      "eventDate": null,
+      "place": "大会会場（直近: 名古屋大学東山キャンパス）",
+      "region": "中部",
+      "mode": "対面",
+      "deadlineText": "例年7月上旬頃",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "未確認",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "参加無料（児童生徒全員＋引率者1名まで大会参加費免除）",
+      "isFree": true,
+      "scaleText": "小中高生ポスター26題（2026年、二次情報）",
+      "scaleRank": 2,
+      "url": "https://osj2026.ornithology.jp/",
+      "note": "鳥類に関する研究が対象。発表なしの参加も可。"
+    },
+    {
+      "id": "opp-056",
+      "name": "日本海洋人間学会 高校生アカデミックコンテスト",
+      "organizer": "日本海洋人間学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "気象・環境",
+        "生物",
+        "人文・社会"
+      ],
+      "target": "高校生（海洋系高校に限らない）",
+      "eventText": "例年秋（直近2026-11-28、次回未確認）",
+      "eventDate": null,
+      "place": "大会会場（直近: 鹿屋体育大学）",
+      "region": "九州",
+      "mode": "対面",
+      "deadlineText": "例年10月下旬頃（要旨提出）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター",
+        "口頭・スライド"
+      ],
+      "awards": "未確認（過去回に優秀発表賞あり）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "高校生発表者・引率教員は参加費無料",
+      "isFree": true,
+      "scaleText": "6校（2024年実績）",
+      "scaleRank": 1,
+      "url": "https://jsmta.jp/%e9%ab%98%e6%a0%a1%e7%94%9f%e3%83%9d%e3%82%b9%e3%82%bf%e3%83%bc%e7%99%ba%e8%a1%a8/",
+      "note": "海と海にかかわる人をテーマとする研究。"
+    },
+    {
+      "id": "opp-057",
+      "name": "日本環境化学会 高校環境化学賞「松居記念賞」",
+      "organizer": "日本環境化学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "化学",
+        "気象・環境"
+      ],
+      "target": "高校生（部活動・個人、課題レポートは対象外）",
+      "eventText": "次回最終審査は2027-06-29〜07-02の討論会期中の1日",
+      "eventDate": null,
+      "place": "キッセイホール（長野・松本）",
+      "region": "中部",
+      "mode": "対面",
+      "deadlineText": "2027-04-06（論文応募）",
+      "deadlineDate": "2027-04-06",
+      "formats": [
+        "レポート審査",
+        "ポスター"
+      ],
+      "awards": "最優秀賞「松居記念賞」1校（副賞5万円）、優秀賞2校（各3万円）、奨励賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "表彰11件（2026年）",
+      "scaleRank": 1,
+      "url": "https://www.j-ec.or.jp/commend/hs.html",
+      "note": "論文一次審査→上位3校が最終審査でポスター発表。旅費支給あり。"
+    },
+    {
+      "id": "opp-058",
+      "name": "日本生理学会 高校生ポスター発表",
+      "organizer": "日本生理学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "生物",
+        "全分野（理系中心）"
+      ],
+      "target": "高校生（中高一貫校の中学生を含む）",
+      "eventText": "次回大会2027-03-27〜29（高校生発表の実施・日時は未確認）",
+      "eventDate": null,
+      "place": "広島国際会議場（次回大会会場）",
+      "region": "中国",
+      "mode": "対面",
+      "deadlineText": "未確認（直近回は1月中旬締切）",
+      "deadlineDate": null,
+      "formats": [
+        "ポスター"
+      ],
+      "awards": "ベストポスター賞等（直近実績）",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "生徒・引率教員・保護者とも無料（直近実績、次回は未確認）",
+      "isFree": null,
+      "scaleText": "19演題・高校生参加者90名（2024年実績）",
+      "scaleRank": 2,
+      "url": "https://www.aeplan.jp/psj2026/highschool/",
+      "note": "生理学に限らずライフサイエンス・自然科学全般が対象（直近要項）。"
+    },
+    {
+      "id": "opp-059",
+      "name": "プラズマ・核融合学会 高校生シンポジウム",
+      "organizer": "プラズマ・核融合学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "物理",
+        "全分野（理系中心）"
+      ],
+      "target": "高校生・高専1〜3年生",
+      "eventText": "次回2027-01-30",
+      "eventDate": "2027-01-30",
+      "place": "名古屋大学東山キャンパス",
+      "region": "中部",
+      "mode": "対面＋オンライン",
+      "deadlineText": "2026-12-18締切済み",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "最優秀大賞・卓越賞・優秀賞・奨励賞・ポスター賞等",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認（2025年は無料）",
+      "isFree": null,
+      "scaleText": "11校・64名（2026年）",
+      "scaleRank": 2,
+      "url": "https://www.jspf.or.jp/koukousei/",
+      "note": "プラズマ・核融合に限らず科学・技術全般。大学研究室での事前プラズマ実習もあり。"
+    },
+    {
+      "id": "opp-060",
+      "name": "電気学会 U-21学生研究発表会",
+      "organizer": "電気学会",
+      "category": "学会・高校生部門",
+      "fields": [
+        "物理",
+        "情報・数学",
+        "全分野（理系中心）"
+      ],
+      "target": "21歳以下の中高生・高専生・専門学校生・大学生（3年生まで）",
+      "eventText": "次回2027-02-27",
+      "eventDate": "2027-02-27",
+      "place": "オンライン",
+      "region": "オンライン",
+      "mode": "オンライン",
+      "deadlineText": "2027-01-08（募集締切）",
+      "deadlineDate": "2027-01-08",
+      "formats": [
+        "口頭・スライド",
+        "動画"
+      ],
+      "awards": "最優秀賞・優秀賞・奨励賞・佳作",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "88件（2026年、うち高校32件）",
+      "scaleRank": 3,
+      "url": "https://www.iee.jp/u-21-2027/",
+      "note": "電気に直接関係しないテーマも可。連名6名まで。"
+    },
+    {
+      "id": "opp-061",
+      "name": "電気学会 高校生みらい創造コンテスト",
+      "organizer": "電気学会 電力・エネルギー部門",
+      "category": "コンテスト",
+      "fields": [
+        "物理",
+        "気象・環境"
+      ],
+      "target": "高校生・高専3年生まで",
+      "eventText": "表彰式・受賞者発表会は2027年3月の全国大会会場（金沢大学）",
+      "eventDate": null,
+      "place": "金沢大学角間キャンパス",
+      "region": "中部",
+      "mode": "書類・審査＋対面",
+      "deadlineText": "2026-10-27締切済み（次年度募集は未確認）",
+      "deadlineDate": null,
+      "formats": [
+        "レポート審査",
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "最優秀賞1編（副賞5万円）・優秀賞2編（3万円）・佳作賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "未確認",
+      "isFree": null,
+      "scaleText": "21校29編（2025年度）",
+      "scaleRank": 1,
+      "url": "https://www.iee.jp/pes/award/student/",
+      "note": "電気・エネルギー・環境がテーマ。未発表作品に限る。"
+    },
+    {
+      "id": "opp-062",
+      "name": "応用物理学会北海道支部 ジュニアセッションコンテスト",
+      "organizer": "応用物理学会 北海道支部",
+      "category": "学会・高校生部門",
+      "fields": [
+        "物理",
+        "化学",
+        "全分野（理系中心）"
+      ],
+      "target": "高校生（中学生も可、教諭・顧問の指導下）",
+      "eventText": "例年11月（直近2026-11-21、次回未確認）",
+      "eventDate": null,
+      "place": "北海道内（直近: 旭川工業高等専門学校）",
+      "region": "北海道",
+      "mode": "対面＋オンライン",
+      "deadlineText": "例年11月上旬頃",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "北海道支部長賞・優秀講演賞・フロンティア賞等",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "無料（旅費一部補助あり）",
+      "isFree": true,
+      "scaleText": "14件・3校（2025年）",
+      "scaleRank": 1,
+      "url": "https://annex.jsap.or.jp/hokkaido/content/files/pdf/R8/62th_meeting_JrS2026.pdf",
+      "note": "自然科学全般。支部講演会の併設企画で北海道開催。"
+    },
+    {
+      "id": "opp-063",
+      "name": "応用物理・物理系学会中国四国支部合同 ジュニアセッション",
+      "organizer": "応用物理学会中国四国支部ほか",
+      "category": "学会・高校生部門",
+      "fields": [
+        "物理"
+      ],
+      "target": "高校生（高専生・中学生も可）",
+      "eventText": "例年7月下旬（直近2026-07-25、次回未確認）",
+      "eventDate": null,
+      "place": "中国・四国地方（直近: 愛媛大学城北キャンパス）",
+      "region": "各地",
+      "mode": "対面",
+      "deadlineText": "例年6月中旬頃",
+      "deadlineDate": null,
+      "formats": [
+        "口頭・スライド",
+        "ポスター"
+      ],
+      "awards": "なし（審査・表彰なし）",
+      "hasAward": false,
+      "bigAward": null,
+      "fee": "無料（生徒・引率教員、旅費補助は条件付き）",
+      "isFree": true,
+      "scaleText": "発表17件（2026年プログラム）",
+      "scaleRank": 1,
+      "url": "https://annex.jsap.or.jp/chushi/meeting/event-2026/",
+      "note": "日本物理教育学会・日本物理学会の支部も合同。途中経過の発表も可。"
+    }
+  ]
+}
