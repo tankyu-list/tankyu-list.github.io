@@ -15,6 +15,12 @@ permissions:
   contents: write
   issues: write
 
+# 2つのワークフローはどちらも main に state をコミットするので、
+# 同時に走らせず順番に実行する（手動実行が重なったとき等）。
+concurrency:
+  group: state-commit
+  cancel-in-progress: false
+
 jobs:
   discovery:
     runs-on: ubuntu-latest
@@ -75,5 +81,7 @@ jobs:
             echo "状態に差分なし"
           else
             git commit -m "chore: 新規候補収集 $(TZ=Asia/Tokyo date +%F)"
+            # 実行中に他のワークフローが push していても取り込んでから push する
+            git pull --rebase
             git push
           fi
