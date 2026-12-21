@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "items": [
     {
       "id": "opp-001",
@@ -169,10 +169,10 @@
       "target": "高校生、個人・チーム、日英可",
       "eventText": "次回2027-02-16〜17",
       "eventDate": "2027-02-16",
-      "place": "宝山ホール（鹿児島）ほか",
+      "place": "宝山ホール（鹿児島市）",
       "region": "九州",
       "mode": "対面",
-      "deadlineText": "2027-01-08（研究概要提出）",
+      "deadlineText": "2027-01-08（研究要項提出）、学校参加登録は2027-01-15〜01-31",
       "deadlineDate": "2027-01-08",
       "formats": [
         "口頭・スライド",
@@ -181,12 +181,12 @@
       "awards": "グランプリに文部科学大臣賞、分野賞あり",
       "hasAward": true,
       "bigAward": "文部科学大臣賞",
-      "fee": "未確認",
-      "isFree": null,
+      "fee": "参加費無料（昼食弁当・交流会・空港行きバス等は任意で有料）",
+      "isFree": true,
       "scaleText": "前回参加69校程度（二次情報）",
       "scaleRank": 4,
       "url": "https://www.glocal-academy.or.jp/symposium?categoryId=0c8430a3-79eb-4ad7-9a8a-38d940e075b8&appDefId=14c92d28-031e-7910-c9a8-a670011e062d",
-      "note": "人文社会〜自然科学・数学・ビジネスまで幅広い。スライド12分＋質疑7分。"
+      "note": "人文社会〜自然科学・数学・ビジネスまで幅広い。スライド12分＋質疑7分、ポスター7分＋質疑5分。グランプリはスライド発表の最優秀から選出。"
     },
     {
       "id": "opp-007",
@@ -226,26 +226,26 @@
         "生物"
       ],
       "target": "高校生",
-      "eventText": "全国大会は例年9月頃＋支部会が各地で開催",
+      "eventText": "全国大会2027-09-02〜04（高校生発表あり・詳細未公開）＋支部会が各地で開催",
       "eventDate": null,
-      "place": "全国大会・各支部（関東・東北・中部・近畿等）",
+      "place": "全国大会は明治大学駿河台キャンパス（東京）、ほか各支部（関東・東北・中部・近畿等）",
       "region": "各地",
       "mode": "対面",
-      "deadlineText": "支部ごとに開催1〜2か月前が目安",
+      "deadlineText": "全国大会は未公開。支部は大会ごとに異なる（例: 関東支部2026年大会は開催約3週間前の2026-02-20締切）",
       "deadlineDate": null,
       "formats": [
         "ポスター",
         "口頭・スライド"
       ],
-      "awards": "高校生ポスター賞",
+      "awards": "支部ごとに中・高校生の発表賞あり（例: 中部支部2026年大会の最優秀口頭・ポスター発表賞）",
       "hasAward": true,
       "bigAward": null,
-      "fee": "支部は無料・会員要件免除の例が多い",
+      "fee": "支部大会は参加無料・高校生発表は会員要件なしの例が多い（関東支部2026年大会で確認）",
       "isFree": true,
       "scaleText": "支部ごとに開催",
       "scaleRank": 3,
-      "url": "https://www.zoology.or.jp/english/archives/news/news-7191",
-      "note": "支部会は近場で参加しやすい。中部支部は遠方者の遠隔口頭も可。"
+      "url": "https://www.zoology.or.jp/annual-meeting/1/",
+      "note": "支部会は近場で参加しやすい。中部支部は遠方者の遠隔口頭も可（2026年大会は中・高校生の口頭11題・ポスター28題）。"
     },
     {
       "id": "opp-009",
@@ -284,26 +284,26 @@
       "fields": [
         "生物"
       ],
-      "target": "高校生（1校最大3件・先着、指導教員経由）",
-      "eventText": "例年3月（2025年は金沢大学）",
-      "eventDate": null,
-      "place": "大会会場",
-      "region": "未定",
+      "target": "高校生（1校3演題まで・先着順、指導教員が登録）",
+      "eventText": "2027-03-07（第68回年会内、会期2027-03-06〜08）",
+      "eventDate": "2027-03-07",
+      "place": "龍谷大学 深草キャンパス（京都市）",
+      "region": "関西",
       "mode": "対面",
-      "deadlineText": "例年 登録11〜12月・要旨1月（二次情報）",
-      "deadlineDate": null,
+      "deadlineText": "発表登録2026-11-20〜2026-12-25（指導教員がフォームで登録）、要旨提出2027-01-08〜01-20",
+      "deadlineDate": "2026-12-25",
       "formats": [
         "ポスター"
       ],
-      "awards": "最優秀賞2・優秀賞4等（2025年実績）",
+      "awards": "各種発表賞あり（2025年は最優秀賞2・優秀賞4）",
       "hasAward": true,
       "bigAward": null,
-      "fee": "未確認",
-      "isFree": null,
-      "scaleText": "例年50〜70件",
+      "fee": "生徒・指導教員は参加無料",
+      "isFree": true,
+      "scaleText": "募集50〜60演題程度（2027年）",
       "scaleRank": 3,
-      "url": "https://jspp.org/annualmeeting/65/sanka.php",
-      "note": "次回日程は公式未確認。"
+      "url": "https://jspp.org/annualmeeting/68/hsinfo.html",
+      "note": "A0ポスター1枚。表彰式・交流会あり。"
     },
     {
       "id": "opp-011",
@@ -1902,16 +1902,16 @@
       "place": "中国・四国地方（直近: 愛媛大学城北キャンパス）",
       "region": "各地",
       "mode": "対面",
-      "deadlineText": "例年6月中旬頃",
+      "deadlineText": "例年6月中旬〜下旬（2026年は講演申込2026-06-19締切・延長後）",
       "deadlineDate": null,
       "formats": [
         "口頭・スライド",
         "ポスター"
       ],
-      "awards": "なし（審査・表彰なし）",
+      "awards": "なし（ジュニアは審査・表彰なし。アドバイスシートで講評あり）",
       "hasAward": false,
       "bigAward": null,
-      "fee": "無料（生徒・引率教員、旅費補助は条件付き）",
+      "fee": "生徒無料（一般1,000円。教員の扱いは要確認）。旅費補助は条件付き（1件につき生徒3名・教員1名まで、宿泊は上限1万円）",
       "isFree": true,
       "scaleText": "発表17件（2026年プログラム）",
       "scaleRank": 1,
