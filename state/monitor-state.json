@@ -43,10 +43,10 @@
     "opp-006": {
       "url": "https://www.glocal-academy.or.jp/symposium?categoryId=0c8430a3-79eb-4ad7-9a8a-38d940e075b8&appDefId=14c92d28-031e-7910-c9a8-a670011e062d",
       "status": 200,
-      "etag": "W/\"d15a17f405d3e1db38afba24bbeae589\"",
+      "etag": "W/\"7eb5d6b81f63c06b573b0564254f32be\"",
       "lastModified": null,
       "method": "hash",
-      "hash": "182e768613a01ae5dbe46fc13bc6d60074fe8ceeea937d155133c77ae84c55b3"
+      "hash": "89de35ccc9465b728bbb92d8383cf397a6ed4210b03daf135db5a76c17c343a9"
     },
     "opp-007": {
       "url": "https://kokusai-h.oiu.ed.jp/news/voyage/archives/929",
@@ -62,7 +62,7 @@
       "etag": null,
       "lastModified": "Sat, 15 Aug 2020 06:00:34 GMT",
       "method": "hash",
-      "hash": "96cec17bfa5246f3b838462fd7587226908ad5dfcbaca13a226698591d7b1ec4"
+      "hash": "7ddf9453af898fd5879113bc653a76b340f26e8a03dbde138d6d6102a6f8032c"
     },
     "opp-009": {
       "url": "https://bsj.or.jp/jpn/others/2026keikaku.pdf",
@@ -78,7 +78,7 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "0e42720e3116981c6d06cbdf44f9f875b0a89678268e4f23db145b8619cfbd91"
+      "hash": "7d9a160ffc25e01c3fd7d291abbb75da7c7b5e3c1b045e16998392fab5175aa0"
     },
     "opp-011": {
       "url": "https://www.jbsoc.or.jp/seika/wp-content/uploads/2026/06/BMB2026-2026-06-15.pdf",
@@ -106,7 +106,11 @@
     },
     "opp-014": {
       "url": "https://pub.confit.atlas.jp/ja/event/general2026/session/2Main-Hall01-60",
-      "lastError": "HTTP 403"
+      "status": 202,
+      "etag": null,
+      "lastModified": null,
+      "method": "hash",
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "opp-015": {
       "url": "https://www.jpgu.org/publications/mailnews/20260312/",
@@ -224,6 +228,14 @@
       "method": "pdf",
       "hash": "c48ff40cce2f7d557e92be2b4cd02b11848fcbacf7bb92ec5bed5050a9a3ab66"
     },
+    "opp-030": {
+      "url": "https://www.jstage.jst.go.jp/article/dojo/97/3/97_970310/_pdf/-char/en",
+      "status": 200,
+      "etag": null,
+      "lastModified": null,
+      "method": "pdf",
+      "hash": "b1590c310b079eedd03008d5c0c56b4622e3b87bc2d7555207debd2be3deca35"
+    },
     "opp-031": {
       "url": "https://event.yomiuri.co.jp/jssa/how",
       "status": 200,
@@ -244,7 +256,7 @@
       "url": "https://myprojects.jp/award/",
       "status": 200,
       "etag": null,
-      "lastModified": "Sat, 19 Dec 2026 04:46:51 GMT",
+      "lastModified": "Mon, 21 Dec 2026 08:04:16 GMT",
       "method": "rss",
       "feedUrl": "https://myprojects.jp/feed/",
       "hash": "2393b1c2aff9e664f574e2f954a1d97ce1ea740ecbdd645804e6b75168487e54",
@@ -361,6 +373,14 @@
       "lastModified": null,
       "method": "hash",
       "hash": "b5e8b885be5ab08a129d70205939d9e69b22574af5c2185eb152d76a19d0781b"
+    },
+    "opp-048": {
+      "url": "https://www.jstage.jst.go.jp/article/rikusui/87/1/87_81/_article/-char/ja",
+      "status": 200,
+      "etag": null,
+      "lastModified": null,
+      "method": "hash",
+      "hash": "3d289df20320d0a2e91d20c1fde4a2bd5c2d1c9fbe3122e72c7251e095724e16"
     },
     "opp-049": {
       "url": "https://www.congre.co.jp/jsrm2027/session/",
@@ -484,7 +504,7 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "93c78da0f911aa86cf14273fe95d7a1eaee28f2f3ecd9e74d3767755074e10bd"
+      "hash": "9bf247b70fd256947a30d0bb9b73216a5e20388b5e9c39d8a0b2d3475eb1389c"
     }
   }
 }
