@@ -1,0 +1,34 @@
+name: データ検証
+
+# データやスキーマ、ツールが変わったら必ず検証する。
+# パッチを使わず data/opportunities.json を直接編集した場合も、
+# 不正な URL や制御文字が入っていればここで失敗して気づける。
+on:
+  push:
+    paths:
+      - "data/**"
+      - "schema/**"
+      - "tools/**"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "data/**"
+      - "schema/**"
+      - "tools/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: データ検証
+        run: python3 tools/validate_data.py

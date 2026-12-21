@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 情報提供フォーム（GitHub アカウント不要）
+    url: https://docs.google.com/forms/d/e/1FAIpQLSehanxUuGRxw9_9wsUyy5Syt23hwNln2caWJYw7ouF45gKFKA/viewform
+    about: GitHub アカウントをお持ちでない方は、こちらから匿名で送れます

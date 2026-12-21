@@ -22,6 +22,12 @@ REQUIRED = list(_ITEM["required"])
 CATEGORIES = set(_ITEM["properties"]["category"]["enum"])
 REGIONS = set(_ITEM["properties"]["region"]["enum"])
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# URL は印字可能な ASCII のみ。HTML の属性を壊しうる文字（引用符・山括弧・
+# バッククォート・バックスラッシュ）と空白は認めない（日本語は %エンコードする）。
+URL_RE = re.compile(r"^https?://[\x21-\x7e]+$")
+URL_FORBIDDEN = set("\"'<>`\\")
+# 改行・タブ以外の制御文字（表示の乱れや偽装に使われうる）
+CONTROL_RE = re.compile(r"[\x00-\x08\x0b-\x1f\x7f\u200b-\u200f\u202a-\u202e\u2066-\u2069]")
 ID_RE = re.compile(r"^opp-\d{3,}$")
 
 
@@ -98,8 +104,17 @@ def validate(doc):
             errors.append(f"{label}: scaleRank は 1〜5 の整数にしてください")
         url = it.get("url", "")
         parsed = urlparse(url) if isinstance(url, str) else None
-        if not parsed or parsed.scheme not in ("http", "https") or not parsed.netloc:
-            errors.append(f"{label}: url 形式が不正です: {url!r}")
+        if (not parsed or parsed.scheme not in ("http", "https")
+                or not parsed.netloc or not URL_RE.match(url)
+                or URL_FORBIDDEN & set(url)):
+            errors.append(f"{label}: url 形式が不正です（http(s) の URL で、"
+                          f"空白・引用符・山括弧などは %エンコードが必要）: {url!r}")
+        elif "@" in parsed.netloc:
+            errors.append(f"{label}: url に利用者情報（@）を含めないでください: {url!r}")
+        for key, value in it.items():
+            texts = value if isinstance(value, list) else [value]
+            if any(isinstance(t, str) and CONTROL_RE.search(t) for t in texts):
+                errors.append(f"{label}: {key} に制御文字・不可視の方向制御文字が含まれています")
     return errors
 
 

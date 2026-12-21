@@ -1,0 +1,39 @@
+name: 情報提供（誤り・不足・新しい発表機会）
+description: 一覧の誤りや不足している情報、まだ載っていない発表機会を教えてください
+title: "[情報提供] "
+labels: ["情報提供"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        いただいた情報は、名称から主催者の公式サイトを探して確認したうえで反映します。
+        Issue は公開されます。個人情報や生徒に関する情報は書かないでください。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 報告の種類
+      options:
+        - 掲載中の情報が間違っている・変わった
+        - 掲載中の項目に情報を補いたい
+        - 新しい発表機会を追加してほしい
+        - 開催が終わった・募集を停止したなど、掲載をやめたほうがよい
+        - その他
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 発表機会の名称
+      description: 一覧に掲載されている名称、または新しく追加してほしいものの名称
+    validations:
+      required: true
+  - type: input
+    id: organizer
+    attributes:
+      label: 主催者
+      description: 学会名・団体名など、わかれば
+  - type: textarea
+    id: detail
+    attributes:
+      label: 内容
+      description: どこがどう違うか、何を追加してほしいか。追加の依頼なら空欄で構いません

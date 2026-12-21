@@ -52,6 +52,9 @@ state/monitor-state.json              tools/apply_patch.py（検証して適用�
 | `config/discovery-queries.json` | 新規候補を探す検索クエリ集 | なし（素のJSON） |
 | `tools/collect_candidates.py` | RSS検索による新規候補の収集 | Python標準ライブラリのみ |
 | `tools/issue_body.py` | Issue 本文を GitHub の長さ制限内に収める | Python標準ライブラリのみ |
+| `docs/feedback-form.md` | 情報提供フォームの仕様と、外部から届いた情報の安全な扱い方 | 特定サービス非依存 |
+| `.github/ISSUE_TEMPLATE/` | GitHub 利用者向けの情報提供テンプレート | GitHub |
+| `.github/workflows/validate.yml` | push のたびのデータ検証 | GitHub Actions |
 | `docs/discovery-ai.md` | 候補の採否判断の手順と生成AI用プロンプト雛形 | 特定サービス非依存 |
 | `.github/workflows/check-updates.yml` | 月1回の変更チェックとIssue作成 | GitHub Actions |
 | `.github/workflows/discovery.yml` | 月1回の候補収集とIssue作成 | GitHub Actions |
@@ -161,10 +164,19 @@ python3 tools/collect_candidates.py   # 新規候補収集を手動実行
 - `bigAward` は文部科学大臣賞など特に大きな賞。表示では太字＋枠線で示す
 - 申込前に、必ず公式ページで最新の募集要項を確認すること
 
-## 追加要望
+## 情報提供（閲覧者からの報告）
 
-追加してほしい学会・発表会があれば、Issue で名称と公式URLを教えて
-ください。公式情報で確認のうえ、一覧へ追加します。
+公開ページに、閲覧している先生方が誤りや不足、新しい発表機会を
+知らせるための案内があります。
+
+- 情報提供フォーム（Google フォーム、アカウント不要・匿名）:
+  回答があると作成者にメールで通知される
+- GitHub の Issue テンプレート（GitHub 利用者向け）
+
+届いた報告は月1回のレビューで、名称から主催者の公式サイトを探して確認し、
+パッチで反映します。**報告に含まれる URL は開かない**などの安全上の
+ルールと、フォームの作り直し方は `docs/feedback-form.md` を参照して
+ください。
 
 ## ライセンス
 

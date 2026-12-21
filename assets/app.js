@@ -12,6 +12,17 @@ function esc(s) {
   }[c]));
 }
 
+// データの URL は検証済みだが、表示時にも http(s) 以外は絶対にリンクにしない
+// （javascript: などを埋め込まれても動かないようにする多重の守り）。
+function safeUrl(u) {
+  try {
+    const url = new URL(String(u));
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
 function fillSelect(id, values) {
   const sel = $(id);
   for (const v of values) {
@@ -76,9 +87,13 @@ function render() {
       : esc(it.deadlineText) + ' <span class="badge">未確定</span>';
     const big = it.bigAward
       ? '<span class="big-award">★ ' + esc(it.bigAward) + "</span><br>" : "";
+    const url = safeUrl(it.url);
+    const name = url
+      ? '<a class="name" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
+        esc(it.name) + "</a>"
+      : '<span class="name">' + esc(it.name) + "</span>";
     return "<tr>" +
-      '<td><a class="name" href="' + esc(it.url) + '" target="_blank" rel="noopener">' +
-        esc(it.name) + "</a>" +
+      "<td>" + name +
         '<div class="sub">主催: ' + esc(it.organizer) + "<br>対象: " + esc(it.target) +
         (it.note ? "<br>" + esc(it.note) : "") + "</div></td>" +
       "<td>" + esc(it.category) + '<div class="sub">' + esc(it.fields.join("・")) + "</div></td>" +

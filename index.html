@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 読み込めるものを自サイトのファイルに限る（インラインスクリプトや外部
+     スクリプトを禁止し、万一データに不正な文字列が入っても実行させない） -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>高校生の探究発表機会一覧</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -10,6 +13,7 @@
 <header>
   <h1>高校生の探究発表機会一覧</h1>
   <p>学会の高校生部門、探究活動の交流会、コンテストを分野を絞らず集めた一覧です。詳細と最新の募集要項は、各名称のリンク先（公式ページ）で確認してください。</p>
+  <p>誤りや不足している情報、新しい発表機会に気づいたら、<a href="https://docs.google.com/forms/d/e/1FAIpQLSehanxUuGRxw9_9wsUyy5Syt23hwNln2caWJYw7ouF45gKFKA/viewform" target="_blank" rel="noopener noreferrer">情報提供フォーム</a>から教えてください（Google アカウントは不要で、匿名で送れます）。</p>
   <p id="meta" class="meta"></p>
 </header>
 
@@ -58,6 +62,15 @@
   </table>
 </div>
 <p class="note">「未確定」は次回日程・締切が未公表、「例年」は過去実績からの目安、「未確認」は公式情報で確認できていない項目です。大きな賞があるものは太字と枠線で示しています。</p>
+<section class="feedback" aria-labelledby="feedback-title">
+  <h2 id="feedback-title">情報提供のお願い</h2>
+  <p>この一覧は、主催者の公式情報をもとに月1回更新していますが、すべての変更を追いきれません。誤りや不足に気づいた先生方からの情報提供が大きな助けになります。</p>
+  <ul>
+    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSehanxUuGRxw9_9wsUyy5Syt23hwNln2caWJYw7ouF45gKFKA/viewform" target="_blank" rel="noopener noreferrer">情報提供フォーム</a>：Google アカウントは不要で、匿名で送れます。発表機会の名称だけでも送れます。</li>
+    <li>GitHub をお使いの方は、<a href="https://github.com/tankyu-list/tankyu-list.github.io/issues/new/choose" target="_blank" rel="noopener noreferrer">GitHub の Issue</a> からも報告できます。</li>
+  </ul>
+  <p>いただいた情報は、名称から主催者の公式サイトを探して確認したうえで反映します。個別の返信はしておりませんので、ご了承ください。個人情報や生徒に関する情報は書かないでください。</p>
+</section>
 <script src="assets/app.js"></script>
 </body>
 </html>

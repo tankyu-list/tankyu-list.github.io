@@ -8,6 +8,8 @@ body {
 }
 h1 { font-size: 1.6rem; line-height: 1.4; }
 .meta, .count, .note { font-size: 0.95rem; }
+.feedback { margin-top: 32px; }
+.feedback h2 { font-size: 1.2rem; }
 .controls {
   display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0;
 }
