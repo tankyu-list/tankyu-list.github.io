@@ -15,13 +15,28 @@ h1 { font-size: 1.6rem; line-height: 1.4; }
 .controls input, .controls select {
   font: inherit; font-size: 1rem; padding: 6px 8px; min-height: 44px;
 }
-.table-wrap { overflow-x: auto; border: 1px solid currentColor; }
-table { border-collapse: collapse; width: 100%; min-width: 1080px; }
+/* 表の見出しはスクロールしても常に表示する（締切と開催日の取り違え防止）。
+   狭い画面では表を枠の中でスクロールさせ、見出しは枠の上端に固定する。
+   表がはみ出さない広い画面では枠のスクロールをやめ、見出しを画面の上端に
+   固定する（スクロールする枠があると sticky はその枠基準になるため）。 */
+.table-wrap {
+  overflow: auto; max-height: 80vh; border: 1px solid currentColor;
+}
+@media (min-width: 1120px) {
+  .table-wrap { overflow: visible; max-height: none; }
+}
+/* collapse だと固定した見出しの罫線が消えるので separate にする */
+table {
+  border-collapse: separate; border-spacing: 0; width: 100%; min-width: 1080px;
+}
 th, td {
   border-bottom: 1px solid; padding: 10px; text-align: left;
   vertical-align: top;
 }
-thead th { border-bottom: 3px double; white-space: nowrap; }
+thead th {
+  position: sticky; top: 0; z-index: 1; background: Canvas;
+  border-bottom: 3px double; white-space: nowrap;
+}
 tbody tr:nth-child(even) td { background: rgba(127, 127, 127, 0.12); }
 .name { font-weight: bold; }
 .sub { font-size: 0.9rem; }

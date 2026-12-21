@@ -94,7 +94,10 @@ function render() {
 }
 
 async function main() {
-  const res = await fetch("data/opportunities.json");
+  // 毎回サーバーに更新の有無を確かめる（GitHub Pages は10分キャッシュさせる
+  // ため、そのままだと更新直後に古いデータが表示されることがある）。
+  // 変わっていなければ 304 が返るだけなので通信量はほとんど増えない。
+  const res = await fetch("data/opportunities.json", { cache: "no-cache" });
   if (!res.ok) throw new Error("data/opportunities.json を読み込めませんでした");
   const doc = await res.json();
   items = doc.items;
