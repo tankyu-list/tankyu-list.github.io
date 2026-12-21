@@ -1917,6 +1917,65 @@
       "scaleRank": 1,
       "url": "https://annex.jsap.or.jp/chushi/meeting/event-2026/",
       "note": "日本物理教育学会・日本物理学会の支部も合同。途中経過の発表も可。"
+    },
+    {
+      "id": "opp-064",
+      "name": "SASS（大学生による中高生のためのSDGs／サステナビリティアワード）",
+      "organizer": "#SASS実行委員会（一般社団法人アンカー・株式会社横田アソシエイツ・北海道東川町）",
+      "category": "コンテスト",
+      "fields": [
+        "SDGs・地域"
+      ],
+      "target": "中学生・高校生（個人またはチーム1〜8名、中高混合可）",
+      "eventText": "結果発表・オンライン表彰式は2027年3月末（予定）",
+      "eventDate": null,
+      "place": "オンライン（動画で応募）",
+      "region": "オンライン",
+      "mode": "書類・審査＋オンライン",
+      "deadlineText": "2027-02-24（2026年度・第7回の動画応募締切）",
+      "deadlineDate": "2027-02-24",
+      "formats": [
+        "動画"
+      ],
+      "awards": "最優秀賞（副賞5万円分）、優秀賞、中学生部門優秀賞、作品賞、ソーシャルビジネス賞、企業・団体の特別賞",
+      "hasAward": true,
+      "bigAward": null,
+      "fee": "参加費無料",
+      "isFree": true,
+      "scaleText": "2020年度から毎年開催（2026年度が第7回）。応募数は未確認",
+      "scaleRank": 2,
+      "url": "https://www.sdgs-award.com/%e5%8b%9f%e9%9b%86%e8%a6%81%e9%a0%85/",
+      "note": "SDGs・サステナビリティをテーマにした2〜5分の動画をYouTube等で提出。大学生の実行委員会が運営。"
+    },
+    {
+      "id": "opp-065",
+      "name": "未来への挑戦 東京農大SDGsコンテスト",
+      "organizer": "東京農業大学（事務局: 高校生新聞社）",
+      "category": "コンテスト",
+      "fields": [
+        "SDGs・地域"
+      ],
+      "target": "高校生",
+      "eventText": "例年12月に最終審査（入賞者がプレゼン）・表彰（2026年は2026-12-12）",
+      "eventDate": null,
+      "place": "東京農業大学 世田谷キャンパス（東京都）",
+      "region": "関東",
+      "mode": "書類・審査＋対面",
+      "deadlineText": "例年7月〜9月上旬（2026年は2026-09-04締切済み）",
+      "deadlineDate": null,
+      "formats": [
+        "レポート審査",
+        "口頭・スライド"
+      ],
+      "awards": "文部科学大臣賞（副賞5万円）、優秀賞、特別賞",
+      "hasAward": true,
+      "bigAward": "文部科学大臣賞",
+      "fee": "未確認（応募料の記載なし）",
+      "isFree": null,
+      "scaleText": "2026年（第5回）は108校・537作品の応募",
+      "scaleRank": 3,
+      "url": "https://www.koukouseishinbun.jp/articles/-/pr/contest/nodai-sdgs/2026",
+      "note": "SDGsの目標と東京農大の「学びのキーワード」を選び、地域社会をよくする考えや取り組みを小論文で応募。最終審査は対面出席が必要。リンク先は2026年の募集要項。"
     }
   ]
 }
