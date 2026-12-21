@@ -33,7 +33,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-from issue_body import fit
+from issue_body import fit, inline
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "opportunities.json"
@@ -249,11 +249,12 @@ def main(argv):
     head = "\n".join(["# 公式ページ変更レポート", "",
                       f"変更 {len(changes)} 件／新規の取得失敗 {len(new_errors)} 件"
                       f"（取得失敗は合計 {len(errors)} 件）", ""])
-    blocks = [f"- [{c['id']}] {c['name']}（{c['method']}） {c['url']}"
-              + (f" 最新: {c['latestTitle']}" if c["latestTitle"] else "")
+    # フィードの題名やエラー文は外部の文字列なので、必ず無害化してから埋め込む
+    blocks = [f"- [{c['id']}] {inline(c['name'])}（{c['method']}） {c['url']}"
+              + (f" 最新: {inline(c['latestTitle'])}" if c["latestTitle"] else "")
               for c in changes]
     for i, e in enumerate(errors):
-        line = f"- [{e['id']}] {e['name']}: {e['error']} {e['url']}"
+        line = f"- [{e['id']}] {inline(e['name'])}: {inline(e['error'])} {e['url']}"
         blocks.append(("\n## 取得失敗\n\n" if i == 0 else "") + line)
     REPORT_MD.write_text("\n".join([head, *blocks]) + "\n", encoding="utf-8")
     ISSUE_MD.write_text(fit(head, blocks), encoding="utf-8")

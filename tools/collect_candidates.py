@@ -33,7 +33,7 @@ from datetime import date, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
-from issue_body import fit
+from issue_body import fit, inline, link_url
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "discovery-queries.json"
@@ -261,11 +261,15 @@ def main():
                       "`docs/discovery-ai.md` の手順で行ってください。", ""])
     blocks = []
     for c in candidates:
-        meta = " / ".join(x for x in (c["published"], c["source"],
-                                       f"クエリ: {c['query']}") if x)
-        blocks.append(f"- [{c['title']}]({c['url']})\n  - {meta}")
+        # 見出しや媒体名は外部の文字列なので、必ず無害化してから埋め込む
+        meta = " / ".join(inline(x) for x in (c["published"], c["source"],
+                                               f"クエリ: {c['query']}") if x)
+        url = link_url(c["url"])
+        head_line = (f"- [{inline(c['title'])}]({url})" if url
+                     else f"- {inline(c['title'])}（URL が不正なためリンクなし）")
+        blocks.append(f"{head_line}\n  - {meta}")
     for i, e in enumerate(errors):
-        line = f"- {e['source']}「{e['query']}」: {e['error']}"
+        line = f"- {inline(e['source'])}「{inline(e['query'])}」: {inline(e['error'])}"
         blocks.append(("\n## 取得失敗\n\n" if i == 0 else "") + line)
     REPORT_MD.write_text("\n".join([head, *blocks]) + "\n", encoding="utf-8")
     ISSUE_MD.write_text(fit(head, blocks), encoding="utf-8")

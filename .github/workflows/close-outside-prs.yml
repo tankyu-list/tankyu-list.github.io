@@ -1,0 +1,33 @@
+name: 外部からのプルリクエストを閉じる
+
+# このリポジトリでは、外部からのプルリクエストを受け付けない。
+# 内容を確かめずにマージしてしまう事故を防ぐため、メンバー以外が作った
+# プルリクエストは自動でコメントを付けて閉じ、情報提供フォームへ案内する。
+#
+# 安全上の注意（このファイルを変更するとき）:
+# - pull_request_target は書き込み権限付きで動くため、プルリクエストの
+#   コードを checkout しない・実行しない
+# - プルリクエストのタイトルや本文を ${{ }} でコマンドに埋め込まない
+#   （使うのは番号と作成者の種別だけ）
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  close:
+    if: >-
+      github.event.pull_request.author_association != 'OWNER' &&
+      github.event.pull_request.author_association != 'MEMBER' &&
+      github.event.pull_request.author_association != 'COLLABORATOR'
+    runs-on: ubuntu-latest
+    steps:
+      - name: コメントを付けて閉じる
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          gh pr close "$PR_NUMBER" --repo "$REPO" --comment "ご協力ありがとうございます。このリポジトリでは、データの正確さを保つため、外部からのプルリクエストは受け付けていません。お手数ですが、公開ページの情報提供フォームか Issue からお知らせください。内容を公式ページで確認したうえで反映します。"

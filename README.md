@@ -52,6 +52,9 @@ state/monitor-state.json              tools/apply_patch.py（検証して適用�
 | `config/discovery-queries.json` | 新規候補を探す検索クエリ集 | なし（素のJSON） |
 | `tools/collect_candidates.py` | RSS検索による新規候補の収集 | Python標準ライブラリのみ |
 | `tools/issue_body.py` | Issue 本文を GitHub の長さ制限内に収める | Python標準ライブラリのみ |
+| `docs/security.md` | 安全のための仕組み（うっかり防止）と管理者が覚えておくこと | 特定サービス非依存 |
+| `AGENTS.md` / `CLAUDE.md` | AI アシスタント向けのルール | 特定サービス非依存 |
+| `.github/workflows/close-outside-prs.yml` | 外部からのプルリクエストを自動で閉じる | GitHub Actions |
 | `docs/feedback-form.md` | 情報提供フォームの仕様と、外部から届いた情報の安全な扱い方 | 特定サービス非依存 |
 | `.github/ISSUE_TEMPLATE/` | GitHub 利用者向けの情報提供テンプレート | GitHub |
 | `.github/workflows/validate.yml` | push のたびのデータ検証 | GitHub Actions |
@@ -176,7 +179,7 @@ python3 tools/collect_candidates.py   # 新規候補収集を手動実行
 届いた報告は月1回のレビューで、名称から主催者の公式サイトを探して確認し、
 パッチで反映します。**報告に含まれる URL は開かない**などの安全上の
 ルールと、フォームの作り直し方は `docs/feedback-form.md` を参照して
-ください。
+ください。リポジトリ全体の安全の仕組みは `docs/security.md` にまとめています。
 
 ## ライセンス
 
