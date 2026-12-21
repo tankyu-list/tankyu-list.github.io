@@ -4,6 +4,10 @@
 コンテストを、分野を絞らず集めた一覧です。開催日・開催地・申込締切・
 発表形態・受賞制度・費用・規模で絞り込み・並び替えできます。
 
+- 公開ページ: <https://tankyu-list.github.io/>
+- リポジトリ: <https://github.com/tankyu-list/tankyu-list.github.io>
+  （Organization `tankyu-list` が所有）
+
 このリポジトリが**正本**です。公開ページ（GitHub Pages）も、Muse の
 Space のような外部の表示先も、ここにある `data/opportunities.json` を
 読んで表示するだけです。特定のサービスに依存しないため、表示先を
@@ -58,15 +62,40 @@ state/monitor-state.json              tools/apply_patch.py（検証して適用�
 
 ## セットアップ
 
-1. GitHub で公開リポジトリを作成し、この一式を push する
-2. リポジトリの Settings → Pages で、Source を「Deploy from a branch」、
-   Branch を `main` / `(root)` にして有効化する
-3. 公開URL（`https://<ユーザー名>.github.io/<リポジトリ名>/`）で表示を確認する
-4. Settings → Actions → General で、Workflow permissions を
-   「Read and write permissions」にする（state のコミットと Issue 作成に必要）
-5. 初期状態を作る: ローカルで `python3 tools/check_updates.py --init` を
-   実行して `state/monitor-state.json` をコミットする
-   （同梱済みの場合は不要。Actions の手動実行でも代替できる）
+現在の構成は、Organization `tankyu-list` の `tankyu-list.github.io`
+リポジトリを GitHub Pages で公開するものです。リポジトリ名が
+`<Organization名>.github.io` なので、公開URLはパスなしの
+`https://tankyu-list.github.io/` になります。個人のアカウント名に
+依存しないため、担当者が替わっても、Organization のメンバーを入れ替える
+だけで URL を変えずに引き継げます。
+
+同じ構成を作り直す（別の Organization へ移す等）ときの手順:
+
+1. Organization を作り（Free プラン）、Settings → Actions → General の
+   Workflow permissions を「Read and write permissions」にする。
+   Organization 側が読み取り専用だと、リポジトリ側で書き込みを許可できない
+2. その Organization に `<Organization名>.github.io` という名前の
+   Public リポジトリを空で作る（README 等は追加しない。ハッシュ方式は
+   SHA-1 のまま）。別名のリポジトリにすると、公開URLは
+   `https://<Organization名>.github.io/<リポジトリ名>/` になる
+3. この一式を push する
+4. リポジトリの Settings → Pages で、Source が「Deploy from a branch」、
+   Branch が `main` / `(root)` になっているか確認する
+   （`*.github.io` という名前のリポジトリでは自動で有効になる）
+5. リポジトリの Settings → Actions → General で、Workflow permissions が
+   「Read and write permissions」になっているか確認する
+   （state のコミットと Issue 作成に必要）
+6. Actions タブで2つのワークフローを「Run workflow」で手動実行し、
+   動作を確認する。`state/` が同梱されていない場合は、ローカルで
+   `python3 tools/check_updates.py --init` を実行してコミットしておくと、
+   初回の実行で全件が「新規」扱いになるのを避けられる
+
+コミットに個人のメールアドレスを残したくない場合は、このリポジトリだけに
+GitHub の noreply アドレスを設定してからコミットする:
+
+```sh
+git config user.email "<ID>+<ユーザー名>@users.noreply.github.com"
+```
 
 以後、毎月1日朝JSTに次の2つが走ります。
 
