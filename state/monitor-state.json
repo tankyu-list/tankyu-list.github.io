@@ -30,7 +30,7 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "6a8ac4701a0548890105a9ff39dc6d2805aaf5c55a9152b3d054d58b918d3d9c"
+      "hash": "f6f3c18e3b7a3b2aac31d148a6dd3c26433208bde9616644e18a92260ec60b95"
     },
     "opp-005": {
       "url": "https://www.jtbbwt.com/files/user/ScienceEdge/files/report/repo2026_sokuhou_jpn.pdf",
@@ -43,10 +43,10 @@
     "opp-006": {
       "url": "https://www.glocal-academy.or.jp/symposium?categoryId=0c8430a3-79eb-4ad7-9a8a-38d940e075b8&appDefId=14c92d28-031e-7910-c9a8-a670011e062d",
       "status": 200,
-      "etag": "W/\"7eb5d6b81f63c06b573b0564254f32be\"",
+      "etag": "W/\"5b27a55564aaf502f6086f8f90bde58f\"",
       "lastModified": null,
       "method": "hash",
-      "hash": "89de35ccc9465b728bbb92d8383cf397a6ed4210b03daf135db5a76c17c343a9"
+      "hash": "aacdb745bebb35bec877ab59a3701f4a5dc312aec54349d7ff3c0b9665816f99"
     },
     "opp-007": {
       "url": "https://kokusai-h.oiu.ed.jp/news/voyage/archives/929",
@@ -57,12 +57,14 @@
       "hash": "744401e21744117520aef4ce88e649345f8dadfc378e0f6fd2e55ad851ba9570"
     },
     "opp-008": {
-      "url": "https://www.zoology.or.jp/english/archives/news/news-7191",
+      "url": "https://www.zoology.or.jp/annual-meeting/1/",
       "status": 200,
       "etag": null,
-      "lastModified": "Sat, 15 Aug 2020 06:00:34 GMT",
-      "method": "hash",
-      "hash": "7ddf9453af898fd5879113bc653a76b340f26e8a03dbde138d6d6102a6f8032c"
+      "lastModified": null,
+      "method": "rss",
+      "feedUrl": "https://www.zoology.or.jp/annual-meeting/1/feed/",
+      "hash": "b8cf6791a5ae8f0306dbb9aea91b3a9f55ead2745fee9238c6ca22062b753595",
+      "latestTitle": "サイトリニューアル"
     },
     "opp-009": {
       "url": "https://bsj.or.jp/jpn/others/2026keikaku.pdf",
@@ -73,12 +75,12 @@
       "hash": "2d344b454395053adf5bf6298558d283ed3cd4264a0daebd4068ce13fee8efea"
     },
     "opp-010": {
-      "url": "https://jspp.org/annualmeeting/65/sanka.php",
+      "url": "https://jspp.org/annualmeeting/68/hsinfo.html",
       "status": 200,
       "etag": null,
-      "lastModified": null,
+      "lastModified": "Mon, 21 Dec 2026 06:04:55 GMT",
       "method": "hash",
-      "hash": "7d9a160ffc25e01c3fd7d291abbb75da7c7b5e3c1b045e16998392fab5175aa0"
+      "hash": "510aba31ce8830844a73c088b61cecb15da7898b0182a680f9bf421b1e68e3e7"
     },
     "opp-011": {
       "url": "https://www.jbsoc.or.jp/seika/wp-content/uploads/2026/06/BMB2026-2026-06-15.pdf",
@@ -119,8 +121,8 @@
       "lastModified": null,
       "method": "rss",
       "feedUrl": "https://www.jpgu.org/feed/",
-      "hash": "a29464a62f0da49547092fc99f039d232e4cb9607ca40f67d579d3c5710e5b17",
-      "latestTitle": "会員システム休止のお知らせ"
+      "hash": "0b241b330e01d67cbbd41bb77b8582f639c829549cdf556aecf4e44a46f90e95",
+      "latestTitle": "Webサイトメンテナンスのお知らせ"
     },
     "opp-016": {
       "url": "http://chugoku.esdcenter.jp/wp-content/uploads/sites/7/2026/03/b71d9e50ddfcfd8029ed0c1c90f2d399.pdf",
@@ -144,7 +146,7 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "270e54dc1e97d05fce8306a56dc95a8f23f80b907907ecb1f702958d97137455"
+      "hash": "291910bbcacfd7b383e4e4f15c2d87487abb34b40767e5369c1a9a5ce50aba61"
     },
     "opp-019": {
       "url": "https://www.ipsj.or.jp/event/89chukosei.html",
@@ -172,7 +174,7 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "f7cb96ca0fc83757c0fda114ca76c80241a897e79ac466513142b3880c58bf47"
+      "hash": "3326fc5c2191564de7c2b9c1342a17f66c9deb96a4110df95891478bf917f8fa"
     },
     "opp-023": {
       "url": "https://www.palaeo-soc-japan.jp/activity.html",
@@ -189,8 +191,8 @@
       "lastModified": null,
       "method": "rss",
       "feedUrl": "https://www.fish-isj.jp/feed/",
-      "hash": "bcc59da1d8b0eb4df74cd202d71ad7ac468d7ae09e459745135620c05515d06f",
-      "latestTitle": "「海と地球のシンポジウム2026」発表課題登録締め切り延長決定！"
+      "hash": "9e4e96c793d5cd1fb3ee8b965c91873be93f593f6614b380f50c5b5b86bcb50b",
+      "latestTitle": "新標準和名スミツキイソハゼ属（Eviotops）の提唱とオスジイソハゼの学名変更"
     },
     "opp-025": {
       "url": "https://www.forestry.jp/content/images/2026/10/%E9%AB%98%E6%A0%A1%E7%94%9F%E3%83%9D%E3%82%B9%E3%83%BF%E3%83%BC%E5%8B%9F%E9%9B%86%E6%A1%88%E5%86%85_261023.pdf",
@@ -234,7 +236,8 @@
       "etag": null,
       "lastModified": null,
       "method": "pdf",
-      "hash": "b1590c310b079eedd03008d5c0c56b4622e3b87bc2d7555207debd2be3deca35"
+      "hash": "b1590c310b079eedd03008d5c0c56b4622e3b87bc2d7555207debd2be3deca35",
+      "lastError": "TimeoutError"
     },
     "opp-031": {
       "url": "https://event.yomiuri.co.jp/jssa/how",
@@ -247,16 +250,16 @@
     "opp-032": {
       "url": "https://manabu.asahi.com/jsec/subscription/index.html",
       "status": 200,
-      "etag": "\"fc12a5183dfa8a015ddd44eb1396635f\"",
-      "lastModified": "Thu, 24 Sep 2026 12:18:34 GMT",
+      "etag": "\"4c537d5c9adf48e096f382f645094c3a\"",
+      "lastModified": "Mon, 28 Dec 2026 13:42:02 GMT",
       "method": "hash",
-      "hash": "2e02cd511405b30134596d2da03f2cb432a97ebeec892e691a1530c508b95932"
+      "hash": "e8de4cf4b7e4c35438fe389391fd5701f8c86ba64b0c58e6af6ddbed57d39d8d"
     },
     "opp-033": {
       "url": "https://myprojects.jp/award/",
       "status": 200,
       "etag": null,
-      "lastModified": "Mon, 21 Dec 2026 08:04:16 GMT",
+      "lastModified": null,
       "method": "rss",
       "feedUrl": "https://myprojects.jp/feed/",
       "hash": "2393b1c2aff9e664f574e2f954a1d97ce1ea740ecbdd645804e6b75168487e54",
@@ -345,10 +348,10 @@
     "opp-044": {
       "url": "https://sbsej.jp/event2/index_2.html",
       "status": 200,
-      "etag": "\"55ef-65d4f110e0ca0\"",
-      "lastModified": "Thu, 08 Oct 2026 07:20:30 GMT",
+      "etag": "\"5587-663ae89be2fb2\"",
+      "lastModified": "Mon, 28 Dec 2026 09:45:46 GMT",
       "method": "hash",
-      "hash": "0ba775d6adb650c8a8b54cdf12c632923962a376a5239b6ac71e6ca5db6caeeb"
+      "hash": "1cd54e3e0b1b1aed23451637e961ef94b0d7c1d8028e6ff072fdc6821c4bb825"
     },
     "opp-045": {
       "url": "http://geosociety.jp/uploads/fckeditor/NEWS_BN/2025-05.pdf",
@@ -380,7 +383,8 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "3d289df20320d0a2e91d20c1fde4a2bd5c2d1c9fbe3122e72c7251e095724e16"
+      "hash": "3d289df20320d0a2e91d20c1fde4a2bd5c2d1c9fbe3122e72c7251e095724e16",
+      "lastError": "ConnectionResetError"
     },
     "opp-049": {
       "url": "https://www.congre.co.jp/jsrm2027/session/",
@@ -388,7 +392,7 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "1ecb62f326b61625862114e9d86d21e359378ffa5f456ed63424b5675553d480"
+      "hash": "8e6ef59fddf203a186f9240c6561567321e625faafd20e57d735789478721c35"
     },
     "opp-050": {
       "url": "https://sesj2026.agr.nagoya-u.ac.jp/highschool-poster.html",
@@ -454,7 +458,8 @@
       "etag": "\"d7f9-6623e983ea280-gzip\"",
       "lastModified": "Thu, 10 Dec 2026 02:47:22 GMT",
       "method": "hash",
-      "hash": "3ae00ed1356d0412cc14167635377b3a83f3aa81fb34b6b3ddb969276d25f476"
+      "hash": "3ae00ed1356d0412cc14167635377b3a83f3aa81fb34b6b3ddb969276d25f476",
+      "lastError": "URLError"
     },
     "opp-058": {
       "url": "https://www.aeplan.jp/psj2026/highschool/",
@@ -480,7 +485,7 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "da7f6ce1af4db2bd5daa9f33389e1b530a3caf9c3e9c3ef89ae3651311e938ab"
+      "hash": "a38ef6b6c2508bb6fc582db2028d46a84b64d39459b791c1f08ed38406bf1188"
     },
     "opp-061": {
       "url": "https://www.iee.jp/pes/award/student/",
@@ -488,7 +493,7 @@
       "etag": null,
       "lastModified": null,
       "method": "hash",
-      "hash": "e941d7a52965a4e2c400af5bd0fd0e369f2e1a7d1832be5b993a37e5eabc4988"
+      "hash": "84e88dedb7938b451e2128c4cf8c7fdd9c3e7e82edaff4aa78c9d2202a13f7bc"
     },
     "opp-062": {
       "url": "https://annex.jsap.or.jp/hokkaido/content/files/pdf/R8/62th_meeting_JrS2026.pdf",
@@ -505,6 +510,26 @@
       "lastModified": null,
       "method": "hash",
       "hash": "9bf247b70fd256947a30d0bb9b73216a5e20388b5e9c39d8a0b2d3475eb1389c"
+    },
+    "opp-064": {
+      "url": "https://www.sdgs-award.com/%e5%8b%9f%e9%9b%86%e8%a6%81%e9%a0%85/",
+      "status": 200,
+      "etag": null,
+      "lastModified": null,
+      "method": "rss",
+      "feedUrl": "https://www.sdgs-award.com/feed/",
+      "hash": "356192a2c526be9e3d2093f52d59ccaff56151dd992db84a79467bb55cc6e57f",
+      "latestTitle": "特別賞・朝日地球会議賞 セッションの視聴について"
+    },
+    "opp-065": {
+      "url": "https://www.koukouseishinbun.jp/articles/-/pr/contest/nodai-sdgs/2026",
+      "status": 200,
+      "etag": null,
+      "lastModified": null,
+      "method": "rss",
+      "feedUrl": "https://www.koukouseishinbun.jp/feed",
+      "hash": "9f9eb01c7eb00951b84f246102fb172bb6b7417f8de466e6cd0b4eb34710c0a3",
+      "latestTitle": "【おすすめ本】現代文につまずいた私、「評論への苦手意識」を払しょくできた"
     }
   }
 }
